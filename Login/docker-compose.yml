@@ -1,0 +1,13 @@
+# 08~10편 실습용 Keycloak. 관리자·사용자 비밀번호는 모두 로컬 전용 테스트 값이다.
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.0.7
+    container_name: login-keycloak
+    command: ["start-dev", "--import-realm", "--http-port=8080"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+    ports:
+      - "18080:8080"
+    volumes:
+      - ./keycloak:/opt/keycloak/data/import:ro

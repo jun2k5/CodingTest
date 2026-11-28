@@ -1,0 +1,4 @@
+1) insert 후 DML 문 수=1, SOQL 수=0
+2) savepoint 뒤 insert → TX 개수=2
+3) rollback(sp) 후 TX 개수=1
+4) 정리 후 TX 개수=0

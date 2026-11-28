@@ -1,0 +1,9 @@
+AccountSyncResourceTest.createsThenUpdates  Pass
+AccountSyncResourceTest.getReturns404WhenMissing  Pass
+AccountSyncResourceTest.partialFailureIs207  Pass
+AccountSyncResourceTest.unknownFieldIs400  Pass
+결과: Passed, 테스트 4개, 통과 4, 실패 0
+커버리지 AccountSyncResource: 89%
+커버리지 AccountTrigger: 100%
+커버리지 AccountTriggerHandler: 87%
+커버리지 TriggerHandler: 41%

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>실습 관리자용: 실습 필드·객체 전체 권한</description>
+    <fieldPermissions><editable>true</editable><field>Account.External_Id__c</field><readable>true</readable></fieldPermissions><fieldPermissions><editable>true</editable><field>Account.Total_Won_Amount__c</field><readable>true</readable></fieldPermissions><fieldPermissions><editable>true</editable><field>Account.Internal_Rating__c</field><readable>true</readable></fieldPermissions><fieldPermissions><editable>true</editable><field>Integration_Log__c.Source__c</field><readable>true</readable></fieldPermissions><fieldPermissions><editable>true</editable><field>Integration_Log__c.Status__c</field><readable>true</readable></fieldPermissions><fieldPermissions><editable>true</editable><field>Integration_Log__c.Message__c</field><readable>true</readable></fieldPermissions><fieldPermissions><editable>true</editable><field>Integration_Log__c.Record_Count__c</field><readable>true</readable></fieldPermissions>
+    <externalCredentialPrincipalAccesses><enabled>true</enabled><externalCredentialPrincipal>Rates_None-Default</externalCredentialPrincipal></externalCredentialPrincipalAccesses>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>SF Dev Practice</label>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Integration_Log__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+</PermissionSet>

@@ -1,0 +1,10 @@
+ExchangeRateClientTest.calloutAfterDmlFails  Pass
+ExchangeRateClientTest.non200Throws  Pass
+ExchangeRateClientTest.parsesRateAndBuildsRequest  Pass
+ExchangeRateClientTest.unknownCurrencyThrows  Pass
+ExchangeRateClientTest.withoutMockCalloutFails  Pass
+결과: Passed, 테스트 5개, 통과 5, 실패 0
+커버리지 AccountTrigger: 100%
+커버리지 AccountTriggerHandler: 87%
+커버리지 ExchangeRateClient: 93%
+커버리지 TriggerHandler: 41%

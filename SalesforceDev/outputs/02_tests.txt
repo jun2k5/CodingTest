@@ -1,0 +1,10 @@
+QueryServiceTest.aggregateWithHaving  Pass
+QueryServiceTest.bindVariablesBlockInjection  Pass
+QueryServiceTest.childToParentDotNotation  Pass
+QueryServiceTest.parentToChildSubquery  Pass
+QueryServiceTest.soslNeedsFixedResultsInTests  Pass
+결과: Passed, 테스트 6개, 통과 6, 실패 0
+커버리지 AccountTrigger: 100%
+커버리지 AccountTriggerHandler: 90%
+커버리지 QueryService: 100%
+커버리지 TriggerHandler: 55%

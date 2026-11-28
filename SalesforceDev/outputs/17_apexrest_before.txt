@@ -1,0 +1,7 @@
+POST /services/apexrest/account-sync (2건) → 200
+  AR-1: created
+  AR-2: created
+POST (정의하지 않은 필드 phone) → 400: 본문 형식 오류: Unknown field: AccountSyncReso…
+GET /services/apexrest/account-sync/AR-1 → 200, {"externalId": "AR-1", "name": "수정됨", "industry": null}
+GET /services/apexrest/account-sync/NOPE → 404, error=not found
+정리 2건 삭제

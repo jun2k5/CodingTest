@@ -1,0 +1,15 @@
+Q1 QueryException
+Q2 100 150 50000
+Q3 false false DUPLICATE_VALUE
+Q4 el He 4
+Q5 true true
+Q6 NullPointerException
+Q7 NullPointerException
+Q8 1 1
+Q9 true 0
+Q10 1 true
+Q11 V23 부모 null
+Q12 V23 부모
+Q13 13
+Q14 true true
+Q15 정리 후 0

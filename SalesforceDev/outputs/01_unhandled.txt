@@ -1,0 +1,3 @@
+insert 직후 UNH 개수=1
+FATAL_ERROR System.MathException: Divide by 0
+실행 실패: System.MathException: Divide by 0

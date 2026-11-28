@@ -1,0 +1,5 @@
+DmlException 유형=FIELD_CUSTOM_VALIDATION_EXCEPTION 필드=(Name)
+메시지=이름에 금지어(blocked)를 쓸 수 없다.
+부분 성공: true, false / 이름에 금지어(blocked)를 쓸 수 없다.
+사용자 정의 예외: OrderValidationException / 주문 금액은 0보다 커야 한다
+finally는 항상 실행된다

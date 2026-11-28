@@ -1,0 +1,14 @@
+ExchangeRateClientTest.calloutAfterDmlFails  Pass
+ExchangeRateClientTest.non200Throws  Pass
+ExchangeRateClientTest.parsesRateAndBuildsRequest  Pass
+ExchangeRateClientTest.unknownCurrencyThrows  Pass
+ExchangeRateClientTest.withoutMockCalloutFails  Pass
+OrderPricingServiceTest.convertsUsingStubbedProvider  Pass
+OrderPricingServiceTest.krwSkipsProvider  Pass
+OrderPricingServiceTest.stubCanAlsoReplaceConcreteClass  Pass
+결과: Passed, 테스트 8개, 통과 8, 실패 0
+커버리지 AccountTrigger: 100%
+커버리지 AccountTriggerHandler: 46%
+커버리지 ExchangeRateClient: 93%
+커버리지 OrderPricingService: 75%
+커버리지 TriggerHandler: 45%

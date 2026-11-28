@@ -1,0 +1,9 @@
+AccountCleanupBatchTest.batchFillsRatingAndLogs  Pass
+AccountCleanupBatchTest.schedulerRegistersCron  Pass
+AccountCleanupBatchTest.scopeMustCoverTestData  Pass
+결과: Passed, 테스트 3개, 통과 3, 실패 0
+커버리지 AccountCleanupBatch: 100%
+커버리지 AccountCleanupScheduler: 100%
+커버리지 AccountTrigger: 100%
+커버리지 AccountTriggerHandler: 90%
+커버리지 TriggerHandler: 64%

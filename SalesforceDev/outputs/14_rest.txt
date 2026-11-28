@@ -1,0 +1,12 @@
+GET /services/data/ → 200, 최신 API 버전 68.0
+GET limits → 200, DailyApiRequests 한도 5000000 (남은 수는 실행마다 다름)
+POST sobjects/Account → 201, success=True
+PATCH sobjects/Account/{id} → 204
+PATCH sobjects/Account/External_Id__c/REST-1 (있음) → 200, created=False
+PATCH sobjects/Account/External_Id__c/REST-2 (없음) → 201, created=True
+GET query → 200, totalSize=2, done=True
+  REST 고객 2 / None
+  REST 고객(수정) / Banking
+POST (Name 없음) → 400, errorCode=REQUIRED_FIELD_MISSING, fields=['Name']
+POST composite → 200, 하위 응답 acc=201, con=201
+DELETE 3건 → 204

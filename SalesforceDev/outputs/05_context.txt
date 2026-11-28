@@ -1,0 +1,11 @@
+--- insert 2건
+BEFORE_INSERT size=2 isBefore=true new=true old=false newMap=false oldMap=false
+AFTER_INSERT size=2 isBefore=false new=true old=false newMap=true oldMap=false
+--- update 1건(Rating만)
+BEFORE_UPDATE size=1 isBefore=true new=true old=true newMap=true oldMap=true
+AFTER_UPDATE size=1 isBefore=false new=true old=true newMap=true oldMap=true
+--- delete 1건
+BEFORE_DELETE size=1 isBefore=true new=false old=true newMap=false oldMap=true
+AFTER_DELETE size=1 isBefore=false new=false old=true newMap=false oldMap=true
+--- undelete 1건
+AFTER_UNDELETE size=1 isBefore=false new=true old=false newMap=true oldMap=false

@@ -1,0 +1,2 @@
+FATAL_ERROR System.LimitException: Too many SOQL queries: 101
+실행 실패: System.LimitException: Too many SOQL queries: 101

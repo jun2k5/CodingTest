@@ -1,0 +1,10 @@
+CSV 2000행, 72,993바이트(실패 의도 행 [500, 1500])
+1) POST jobs/ingest → 200, state=Open
+2) PUT jobs/ingest/{id}/batches → 201
+3) PATCH state=UploadComplete → 200, state=UploadComplete
+4) 상태 변화: InProgress → JobComplete
+   처리 2000행, 실패 2행
+5) 실패 BULK-0500: REQUIRED_FIELD_MISSING:필요한 필드가 없습니다: [Name]:Name --
+5) 실패 BULK-1500: REQUIRED_FIELD_MISSING:필요한 필드가 없습니다: [Name]:Name --
+6) 같은 CSV 재업로드: 성공 1998행 중 생성 0, 수정 1998
+정리: 조회 1998건(쿼리 페이지를 nextRecordsUrl로 이어 받음), delete 작업 JobComplete, 처리 1998

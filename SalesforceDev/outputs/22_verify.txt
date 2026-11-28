@@ -1,0 +1,15 @@
+Q1 3
+Q2 true false
+Q3 2
+Q4 1 2
+Q5 null
+Q6 -2147483648
+Q7 2026-02-28 00:00:00
+Q8 null nullx
+Q9 ListException
+Q10 (try, catch, finally)
+Q11 true false
+Q12 성공=2 DML문=1
+Q13 그대로
+Q14 2 4 3
+Q15 (1, 2, 3)

@@ -1,0 +1,8 @@
+insert(allOrNone=false) 0: 성공
+insert(allOrNone=false) 1: 실패 REQUIRED_FIELD_MISSING (Name)
+insert(allOrNone=false) 2: 성공
+insert(기본) 예외: REQUIRED_FIELD_MISSING 행=1 필드=(Name)
+D3 개수=2
+upsert 1차 D3-1: 생성
+upsert 2차 D3-1: 수정
+upsert 2차 D3-2: 생성

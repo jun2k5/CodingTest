@@ -1,0 +1,1 @@
+ExchangeRateClientTest.withoutMockCalloutFails  Fail  System.AssertException: Assertion Failed: TestMethod로 정의된 방법은 웹 서비스 콜아웃을 지원하지 않습니다.

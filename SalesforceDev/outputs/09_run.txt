@@ -1,0 +1,1 @@
+enqueue 직후 상태=Queued

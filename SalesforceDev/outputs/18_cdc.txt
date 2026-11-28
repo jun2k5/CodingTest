@@ -1,0 +1,5 @@
+REST로 생성 → 수정(Industry, Rating) → 삭제
+구독 트리거가 남긴 로그 3건(몇 초 뒤 도착):
+  CREATE fields=
+  UPDATE fields=Industry,Rating
+  DELETE fields=

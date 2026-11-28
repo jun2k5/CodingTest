@@ -1,0 +1,5 @@
+AsyncDemo Queueable Completed
+AsyncDemo Queueable Completed
+A9 둘: Queueable 처리됨
+A9 하나: Queueable 처리됨
+이어 붙인 LogJob이 남긴 로그=1

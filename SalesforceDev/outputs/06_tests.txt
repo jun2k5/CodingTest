@@ -1,0 +1,14 @@
+AccountTriggerHandlerTest.addErrorBlocksOnlyBadRows  Pass
+AccountTriggerHandlerTest.beforeTriggerTrimsName  Pass
+AccountTriggerHandlerTest.bulk200RecordsInOneTransaction  Pass
+AccountTriggerHandlerTest.bypassSkipsHandler  Pass
+AccountTriggerHandlerTest.laterUpdateInSameTransactionIsNotSkipped  Pass
+AccountTriggerHandlerTest.recursionGuardRunsOncePerRecord  Pass
+OpportunityTriggerHandlerTest.bulkInsertUsesFewQueries  Pass
+OpportunityTriggerHandlerTest.wonAmountsAreSummed  Pass
+결과: Passed, 테스트 8개, 통과 8, 실패 0
+커버리지 AccountTrigger: 100%
+커버리지 AccountTriggerHandler: 90%
+커버리지 OpportunityTrigger: 100%
+커버리지 OpportunityTriggerHandler: 96%
+커버리지 TriggerHandler: 64%

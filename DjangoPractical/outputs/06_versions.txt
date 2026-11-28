@@ -1,0 +1,2 @@
+v1 author: 'alice'
+v2 author: {'id': 3, 'username': 'alice'}

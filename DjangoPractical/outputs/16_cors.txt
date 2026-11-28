@@ -1,0 +1,3 @@
+버킷 CORS 규칙: AllowedOrigins=['http://localhost:5173'] AllowedMethods=['PUT', 'GET']
+Origin http://localhost:5173 → 200, Allow-Origin=http://localhost:5173
+Origin http://evil.example   → 403, Allow-Origin=None

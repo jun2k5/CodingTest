@@ -1,0 +1,15 @@
+POST /api/v1/posts/{id}/publish/
+HTTP 200
+{
+  "id": 3,
+  "title": "발행할 글",
+  "content": "열 글자가 넘는 본문입니다",
+  "status": "published",
+  "tags": [],
+  "author": "alice",
+  "view_count": 0,
+  "comment_count": 0,
+  "created_at": "<시각>",
+  "updated_at": "<시각>",
+  "published_at": "<시각>"
+}

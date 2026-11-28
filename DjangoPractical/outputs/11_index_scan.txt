@@ -1,0 +1,2 @@
+Index Scan using board_post_pkey on board_post (actual rows=1 loops=1)
+  Index Cond: (id = 150000)

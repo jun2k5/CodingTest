@@ -1,0 +1,1 @@
+GET /api/v1/nope/ → 404, Content-Type=text/html; charset=utf-8, 본문 179바이트, 디버그 페이지=아니오

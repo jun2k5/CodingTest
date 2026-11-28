@@ -1,0 +1,8 @@
+GET /api/v1/posts/{id}/  (bob, 남의 임시 글)
+HTTP 404
+{
+  "error": {
+    "code": "not_found",
+    "message": "대상을 찾을 수 없다."
+  }
+}

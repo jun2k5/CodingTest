@@ -1,0 +1,5 @@
+Limit (actual rows=10 loops=1)
+  ->  Sort (actual rows=10 loops=1)
+        Sort Key: view_count DESC
+        Sort Method: top-N heapsort  Memory: 25kB
+        ->  Seq Scan on board_post (actual rows=200000 loops=1)

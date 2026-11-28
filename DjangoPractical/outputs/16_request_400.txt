@@ -1,0 +1,13 @@
+POST /api/v1/posts/{id}/attachments/  {"filename": "run.exe", ...}
+HTTP 400
+{
+  "error": {
+    "code": "validation_error",
+    "message": "입력값이 올바르지 않다.",
+    "details": {
+      "file": [
+        "허용하지 않는 확장자다: .exe"
+      ]
+    }
+  }
+}

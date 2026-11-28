@@ -1,0 +1,8 @@
+# 운영 이미지에 들어가는 패키지(17편). 버전을 고정해 빌드마다 같은 결과를 얻는다.
+Django==5.2.19
+djangorestframework==3.18.3
+django-filter==26.2
+drf-spectacular==0.30.0
+psycopg[binary]==3.3.9
+boto3==1.44.13
+gunicorn==27.0.1

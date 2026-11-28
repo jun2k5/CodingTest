@@ -1,0 +1,13 @@
+POST /api/v1/posts/{id}/publish/  (본문 3자)
+HTTP 400
+{
+  "error": {
+    "code": "validation_error",
+    "message": "입력값이 올바르지 않다.",
+    "details": {
+      "content": [
+        "발행하려면 본문이 10자 이상이어야 한다."
+      ]
+    }
+  }
+}

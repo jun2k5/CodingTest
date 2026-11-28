@@ -1,0 +1,2 @@
+exists(): SELECT 1 AS "a" FROM "board_post" WHERE "board_post"."status" = 'published' LIMIT 1
+count():  SELECT COUNT(*) AS "__count" FROM "board_post" WHERE "board_post"."status" = 'published'

@@ -1,0 +1,3 @@
+RUN pip install -r requirements.txt  CACHED
+COPY --chown=app:app . .
+RUN DJANGO_SECRET_KEY=build-only DB_PASSWORD=x S3_ACCESS_KEY

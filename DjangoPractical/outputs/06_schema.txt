@@ -1,0 +1,10 @@
+paths:
+  /api/v1/attachments/{attachment_id}/complete/
+  /api/v1/attachments/{attachment_id}/download/
+  /api/v1/feed/
+  /api/v1/posts/
+  /api/v1/posts/{id}/
+  /api/v1/posts/{id}/publish/
+  /api/v1/posts/{post_id}/attachments/
+  /api/v1/posts/{post_id}/comments/
+GET posts 파라미터: ['author', 'created_after', 'created_before', 'ordering', 'page', 'page_size', 'search', 'status', 'tag']

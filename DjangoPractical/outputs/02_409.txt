@@ -1,0 +1,8 @@
+POST /api/v1/posts/{id}/publish/  (이미 발행)
+HTTP 409
+{
+  "error": {
+    "code": "conflict",
+    "message": "이미 발행한 글이다."
+  }
+}

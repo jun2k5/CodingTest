@@ -1,0 +1,8 @@
+board_post_author_id_1d40598b
+  btree (author_id)
+board_post_pkey
+  btree (id)
+post_author_created_idx
+  btree (author_id, created_at DESC)
+post_published_created_idx
+  btree (created_at DESC, id DESC) WHERE ((status)::text = 'published'::text)

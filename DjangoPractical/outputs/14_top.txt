@@ -1,0 +1,7 @@
+calls=5  rows=15  SELECT "board_post"."id", "board_post"."author_id", "board_post"."title", "board_post"."content", "board_post"
+calls=5  rows=15  SELECT ("board_post_tags"."post_id") AS "_prefetch_related_val_post_id", "board_tag"."id", "board_tag"."name" 
+calls=5  rows=5   SELECT COUNT(*) AS "__count" FROM "board_post" WHERE "board_post"."status" = $1
+calls=3  rows=3   SELECT "board_post"."id", "board_post"."author_id", "board_post"."title", "board_post"."content", "board_post"
+calls=3  rows=3   SELECT "board_post"."id", "board_post"."view_count" FROM "board_post" WHERE "board_post"."id" = $1 LIMIT $2
+calls=3  rows=3   SELECT ("board_post_tags"."post_id") AS "_prefetch_related_val_post_id", "board_tag"."id", "board_tag"."name" 
+calls=3  rows=3   UPDATE "board_post" SET "view_count" = ("board_post"."view_count" + $1) WHERE "board_post"."id" = $2

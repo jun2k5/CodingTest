@@ -1,0 +1,4 @@
+다른 Content-Type으로 PUT  → 403
+키를 바꿔 PUT              → 403
+서명 없이 PUT              → 403
+정상 PUT                 → 200

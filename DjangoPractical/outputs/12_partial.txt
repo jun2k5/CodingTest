@@ -1,0 +1,13 @@
+[부분 인덱스 없음]
+Limit (actual rows=20 loops=1)
+  ->  Sort (actual rows=20 loops=1)
+        Sort Key: created_at DESC, id DESC
+        Sort Method: top-N heapsort  Memory: 26kB
+        ->  Seq Scan on board_post (actual rows=180000 loops=1)
+              Filter: ((status)::text = 'published'::text)
+              Rows Removed by Filter: 20000
+
+[부분 인덱스 WHERE status = 'published']
+Limit (actual rows=20 loops=1)
+  ->  Index Only Scan using post_published_created_idx on board_post (actual rows=20 loops=1)
+        Heap Fetches: 0

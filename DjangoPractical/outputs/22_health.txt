@@ -1,0 +1,3 @@
+(DB 컨테이너 중지 상태)
+/healthz 200 {"status": "ok", "version": "v1"}
+/readyz 503 {"status": "fail", "checks": {"db": "fail", "storage": "ok"}}

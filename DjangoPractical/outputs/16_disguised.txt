@@ -1,0 +1,13 @@
+POST /api/v1/attachments/{id}/complete/  (cat.png, 내용은 HTML)
+HTTP 400
+{
+  "error": {
+    "code": "validation_error",
+    "message": "입력값이 올바르지 않다.",
+    "details": {
+      "file": [
+        "파일 내용이 Content-Type과 맞지 않는다"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+exit=1
+Migrations for 'board':
+  board\migrations\0002_post_pinned.py
+    + Add field pinned to post

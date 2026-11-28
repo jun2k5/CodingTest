@@ -1,0 +1,10 @@
+트리거: pull_request, push
+단계:
+  1. actions/checkout@v4
+  2. actions/setup-python@v5
+  3. pip install -r requirements-dev.txt
+  4. Lint
+  5. Start db and s3
+  6. Migrations are up to date
+  7. OpenAPI schema is valid
+  8. Tests (docker 표시 테스트 제외)

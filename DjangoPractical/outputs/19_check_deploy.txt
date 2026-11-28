@@ -1,0 +1,5 @@
+[개발 기본값] 6 issues (0 silenced)
+경고: W004, W008, W009, W012, W016, W018
+
+[운영 환경 변수] 2 issues (0 silenced)
+경고: W005, W021

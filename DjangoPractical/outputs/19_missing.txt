@@ -1,0 +1,2 @@
+$ DJANGO_DEBUG=0 python manage.py check
+RuntimeError: 환경 변수 DJANGO_SECRET_KEY가 필요하다

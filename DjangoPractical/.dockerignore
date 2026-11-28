@@ -1,0 +1,13 @@
+.venv
+.git
+**/__pycache__
+*.pyc
+outputs
+staticfiles
+.coverage
+htmlcov
+.env
+.env.*
+!.env.compose
+docker/s3
+review

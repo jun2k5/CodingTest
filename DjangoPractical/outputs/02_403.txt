@@ -1,0 +1,8 @@
+PATCH /api/v1/posts/{id}/  (bob)
+HTTP 403
+{
+  "error": {
+    "code": "permission_denied",
+    "message": "이 작업을 수행할 권한이 없습니다."
+  }
+}

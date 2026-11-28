@@ -1,0 +1,12 @@
+[run]
+source = board, core, uploads
+branch = True
+omit =
+    */migrations/*
+    */tests/*
+    */apps.py
+    */admin.py
+
+[report]
+show_missing = True
+skip_covered = False

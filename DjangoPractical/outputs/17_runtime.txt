@@ -1,0 +1,4 @@
+admin
+rest_framework
+DJANGO_DEBUG=0
+Python 3.13.18

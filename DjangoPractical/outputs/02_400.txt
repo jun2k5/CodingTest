@@ -1,0 +1,16 @@
+POST /api/v1/posts/  {"title": " ", "tags": ["a", "A"]}
+HTTP 400
+{
+  "error": {
+    "code": "validation_error",
+    "message": "입력값이 올바르지 않다.",
+    "details": {
+      "title": [
+        "이 필드는 blank일 수 없습니다."
+      ],
+      "tags": [
+        "같은 태그를 두 번 넣을 수 없다."
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+count=25
+next=http://testserver/api/v1/posts/?page=3&page_size=10
+previous=http://testserver/api/v1/posts/?page_size=10
+titles=['글 15', '글 14', '글 13', '글 12', '글 11', '글 10', '글 09', '글 08', '글 07', '글 06']

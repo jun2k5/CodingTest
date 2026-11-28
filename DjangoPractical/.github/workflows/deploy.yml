@@ -1,0 +1,50 @@
+# 21편: EC2 배포 예시(문서 기준, 실행하지 않음).
+# main에 병합되면 이미지를 빌드해 레지스트리(GHCR)에 올리고, EC2에 SSH로 들어가 deploy.sh를 실행한다.
+name: deploy
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.meta.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: meta
+        run: echo "tag=${GITHUB_SHA::12}" >> "$GITHUB_OUTPUT"
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: ghcr.io/${{ github.repository }}/app:${{ steps.meta.outputs.tag }}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production   # 저장소 설정에서 승인자를 두면 사람이 승인해야 진행된다
+    steps:
+      - name: SSH로 EC2에서 배포 스크립트 실행
+        env:
+          SSH_KEY: ${{ secrets.EC2_SSH_KEY }}
+          HOST: ${{ secrets.EC2_HOST }}
+          TAG: ${{ needs.build.outputs.tag }}
+        run: |
+          install -m 600 /dev/null key.pem && echo "$SSH_KEY" > key.pem
+          ssh -i key.pem -o StrictHostKeyChecking=accept-new "ubuntu@$HOST" \
+            "cd /srv/dprac && docker compose pull app && scripts/deploy.sh $TAG"
+          rm -f key.pem

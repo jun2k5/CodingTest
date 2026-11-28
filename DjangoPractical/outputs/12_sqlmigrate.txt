@@ -1,0 +1,2 @@
+CREATE INDEX "post_author_created_idx" ON "board_post" ("author_id", "created_at" DESC);
+CREATE INDEX "post_published_created_idx" ON "board_post" ("created_at" DESC, "id" DESC) WHERE "status" = 'published';

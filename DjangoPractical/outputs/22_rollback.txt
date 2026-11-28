@@ -1,0 +1,18 @@
+$ scripts/deploy.sh v1
+[deploy] 새 버전 v1 빌드 (이전: 없음)
+[deploy] 마이그레이션
+[deploy] 앱 교체
+[deploy] 성공: v1 healthy
+exit=0
+
+$ APP_FORCE_UNHEALTHY=1 scripts/deploy.sh v2
+[deploy] 새 버전 v2 빌드 (이전: v1)
+[deploy] 마이그레이션
+[deploy] 앱 교체
+[deploy] 실패: v2 헬스 체크 통과 못 함
+[deploy] 롤백: v1 로 되돌림
+[deploy] 롤백 완료: v1 healthy
+exit=1
+
+기록된 현재 버전: v1
+실행 중인 컨테이너의 APP_VERSION: v1

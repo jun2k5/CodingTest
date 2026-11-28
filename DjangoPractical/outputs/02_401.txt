@@ -1,0 +1,9 @@
+POST /api/v1/posts/  (토큰 없음)
+HTTP 401
+WWW-Authenticate: Token
+{
+  "error": {
+    "code": "not_authenticated",
+    "message": "자격 인증 데이터가 제공되지 않았습니다."
+  }
+}

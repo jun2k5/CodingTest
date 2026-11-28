@@ -1,0 +1,3 @@
+쿼리 2개
+"board_post" WHERE "board_post"."id" IN (1, 2, 3) ORDER BY "board_post"."created_at" DESC, "board_post"."id" DESC
+"board_tag" INNER JOIN "board_post_tags" ON ("board_tag"."id" = "board_post_tags"."tag_id") WHERE "board_post_tags"."pos

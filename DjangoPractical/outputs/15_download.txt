@@ -1,0 +1,3 @@
+GET <내려받기 URL>
+HTTP 200
+Content-Disposition: attachment; filename="diagram.png"

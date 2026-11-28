@@ -1,0 +1,1 @@
+calls=3 UPDATE "board_post" SET "view_count" = ("board_post"."view_count" + $1) WHERE "board_post"."id" = $2

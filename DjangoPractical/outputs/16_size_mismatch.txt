@@ -1,0 +1,13 @@
+POST /api/v1/attachments/{id}/complete/  (신고 10바이트, 실제 64바이트)
+HTTP 400
+{
+  "error": {
+    "code": "validation_error",
+    "message": "입력값이 올바르지 않다.",
+    "details": {
+      "file": [
+        "신고한 크기(10)와 실제 크기(64)가 다르다"
+      ]
+    }
+  }
+}

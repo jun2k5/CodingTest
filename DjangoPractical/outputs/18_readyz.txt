@@ -1,0 +1,3 @@
+GET /readyz (nginx:18080 → app:8000)
+HTTP 200
+{"status": "ok", "checks": {"db": "ok", "storage": "ok"}}

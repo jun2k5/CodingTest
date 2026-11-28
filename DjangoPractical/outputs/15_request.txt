@@ -1,0 +1,17 @@
+POST /api/v1/posts/{id}/attachments/
+HTTP 201
+{
+  "id": "<uuid>",
+  "filename": "diagram.png",
+  "content_type": "image/png",
+  "size": 64,
+  "status": "pending",
+  "upload": {
+    "method": "PUT",
+    "url": "http://127.0.0.1:18333/attachments/posts/1/<key>.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=...&X-Amz-Date=...&X-Amz-Expires=300&X-Amz-SignedHeaders=content-type%3Bhost&X-Amz-Signature=...",
+    "headers": {
+      "Content-Type": "image/png"
+    },
+    "expires_in": 300
+  }
+}

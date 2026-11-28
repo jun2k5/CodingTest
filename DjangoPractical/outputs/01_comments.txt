@@ -1,0 +1,15 @@
+GET /api/v1/posts/{id}/comments/
+HTTP 200
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 1,
+      "content": "좋은 글",
+      "author": "alice",
+      "created_at": "<시각>"
+    }
+  ]
+}

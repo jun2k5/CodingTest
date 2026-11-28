@@ -1,0 +1,1 @@
+WHERE ("board_post"."status" = 'published' AND (UPPER("board_post"."title"::text) LIKE UPPER('%django%') OR UPPER("board_post"."content"::text) LIKE UPPER('%django%')))

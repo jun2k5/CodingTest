@@ -1,0 +1,1 @@
+SELECT "board_post"."id" AS "id", COUNT("board_comment"."id") AS "comment_count" FROM "board_post" LEFT OUTER JOIN "board_comment" ON ("board_post"."id" = "board_comment"."post_id") GROUP BY 1

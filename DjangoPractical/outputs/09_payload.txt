@@ -1,0 +1,1 @@
+{"url": "http://hooks.example/publish", "body": {"event": "post.published", "post_id": 7, "title": "발행 글"}, "timeout": 3}

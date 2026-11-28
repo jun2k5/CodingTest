@@ -1,0 +1,1 @@
+{"level": "INFO", "logger": "app.request", "message": "request", "request_id": "log-demo-1", "method": "GET", "path": "/healthz", "status": 200, "duration_ms": "<ms>"}

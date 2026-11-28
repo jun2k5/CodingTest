@@ -1,0 +1,8 @@
+POST /api/v1/posts/  (Content-Type: text/plain)
+HTTP 415
+{
+  "error": {
+    "code": "unsupported_media_type",
+    "message": "요청된 \"text/plain\"가 지원되지 않는 미디어 형태입니다."
+  }
+}

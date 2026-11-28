@@ -1,0 +1,8 @@
+/api/<version>/attachments/<uuid:attachment_id>/complete/  [attachment-complete]
+/api/<version>/attachments/<uuid:attachment_id>/download/  [attachment-download]
+/api/<version>/feed/  [feed]
+/api/<version>/posts/  [post-list]
+/api/<version>/posts/<int:post_id>/attachments/  [attachment-create]
+/api/<version>/posts/<int:post_id>/comments/  [post-comments]
+/api/<version>/posts/<pk>/  [post-detail]
+/api/<version>/posts/<pk>/publish/  [post-publish]

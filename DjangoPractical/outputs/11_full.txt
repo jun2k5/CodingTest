@@ -1,0 +1,7 @@
+# 실행마다 다름
+Seq Scan on board_post  (cost=0.00..5165.00 rows=2111 width=8) (actual time=0.007..8.305 rows=2000 loops=1)
+  Filter: (view_count < 100)
+  Rows Removed by Filter: 198000
+  Buffers: shared hit=2665
+Planning Time: 0.039 ms
+Execution Time: 8.368 ms

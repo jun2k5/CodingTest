@@ -1,0 +1,2 @@
+$ docker run --rm --entrypoint id dprac-app:17
+uid=999(app) gid=999(app) groups=999(app)

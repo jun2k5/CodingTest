@@ -1,0 +1,16 @@
+POST /api/v1/posts/
+HTTP 201
+Location: /api/v1/posts/1/
+{
+  "id": 1,
+  "title": "첫 글",
+  "content": "본문입니다",
+  "status": "draft",
+  "tags": [],
+  "author": "alice",
+  "view_count": 0,
+  "comment_count": 0,
+  "created_at": "<시각>",
+  "updated_at": "<시각>",
+  "published_at": null
+}

@@ -1,0 +1,5 @@
+CommentFactory() 한 줄이 넣은 테이블:
+auth_user
+board_post
+auth_user
+board_comment

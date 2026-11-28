@@ -1,0 +1,6 @@
+?author=alice             → ['인덱스 설계', 'Django ORM 정리']
+?tag=SQL                  → ['SQL 조인', '인덱스 설계']
+?tag=django&author=bob    → []
+?search=django            → ['인덱스 설계', 'Django ORM 정리']
+?ordering=-view_count     → ['Django ORM 정리', 'SQL 조인', '인덱스 설계']
+?ordering=title           → ['인덱스 설계', 'Django ORM 정리', 'SQL 조인']

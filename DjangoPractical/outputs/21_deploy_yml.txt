@@ -1,0 +1,5 @@
+jobs: ['build', 'deploy']
+deploy.needs: build
+environment: production
+concurrency: {'group': 'deploy-production', 'cancel-in-progress': False}
+bash -n deploy.sh: exit=0

@@ -1,0 +1,4 @@
+app running
+db running
+nginx running
+s3 running

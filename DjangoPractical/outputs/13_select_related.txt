@@ -1,0 +1,1 @@
+SELECT "board_post"."id", "board_post"."author_id", "board_post"."title", "auth_user"."id", "auth_user"."username" FROM "board_post" INNER JOIN "auth_user" ON ("board_post"."author_id" = "auth_user"."id") ORDER BY "board_post"."created_at" DESC, "board_post"."id" DESC

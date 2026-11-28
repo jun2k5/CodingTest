@@ -1,0 +1,15 @@
+[복합 인덱스 없음: FK 인덱스만]
+Limit (actual rows=20 loops=1)
+  ->  Sort (actual rows=20 loops=1)
+        Sort Key: created_at DESC
+        Sort Method: top-N heapsort  Memory: 26kB
+        ->  Bitmap Heap Scan on board_post (actual rows=200 loops=1)
+              Recheck Cond: (author_id = 100042)
+              Heap Blocks: exact=200
+              ->  Bitmap Index Scan on board_post_author_id_1d40598b (actual rows=200 loops=1)
+                    Index Cond: (author_id = 100042)
+
+[복합 인덱스 (author_id, created_at DESC)]
+Limit (actual rows=20 loops=1)
+  ->  Index Scan using post_author_created_idx on board_post (actual rows=20 loops=1)
+        Index Cond: (author_id = 100042)

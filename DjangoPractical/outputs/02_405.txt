@@ -1,0 +1,9 @@
+PUT /api/v1/feed/
+HTTP 405
+Allow: GET, HEAD, OPTIONS
+{
+  "error": {
+    "code": "method_not_allowed",
+    "message": "메서드 \"PUT\"는 허용되지 않습니다."
+  }
+}

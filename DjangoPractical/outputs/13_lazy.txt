@@ -1,0 +1,3 @@
+filter()만: 0쿼리
+list() 두 번 + count(): 1쿼리
+새 쿼리셋 count(): 1쿼리

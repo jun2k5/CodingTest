@@ -1,0 +1,2 @@
+GET /static/rest_framework/css/default.css → 200, Server=nginx/1.27.5, X-Request-ID=없음(Django를 거치지 않음)
+GET /api/v1/posts/ → 200, X-Request-ID=있음

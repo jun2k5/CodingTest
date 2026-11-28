@@ -1,0 +1,7 @@
+'photo.png'            image/png             1000 → 통과
+'photo.gif'            image/gif             1000 → ['허용하지 않는 확장자다: .gif']
+'photo.png'            image/jpeg            1000 → ['확장자 .png와 Content-Type image/jpeg이 맞지 않는다']
+'photo.PNG'            image/png                0 → ['크기는 1~10485760바이트다']
+'big.pdf'              application/pdf   20971520 → ['크기는 1~10485760바이트다']
+'../etc/passwd.png'    image/png               10 → ['파일 이름에 경로 구분자를 쓸 수 없다']
+'script.html'          text/html               10 → ['허용하지 않는 확장자다: .html']

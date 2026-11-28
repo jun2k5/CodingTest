@@ -1,0 +1,70 @@
+# 로컬 실습 환경. 비밀번호·키는 로컬 전용 테스트 값이다.
+# 기본: db, s3만 뜬다.  앱까지: docker compose --profile app up -d --build (18편)
+services:
+  db:
+    image: postgres:17
+    container_name: dprac-pg
+    environment:
+      POSTGRES_DB: dprac
+      POSTGRES_USER: dprac
+      POSTGRES_PASSWORD: dprac-local-only
+    ports:
+      - "54330:5432"
+    command:
+      - postgres
+      - -c
+      - shared_preload_libraries=pg_stat_statements
+      - -c
+      - pg_stat_statements.track=all
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dprac -d dprac"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  s3:
+    # MinIO 공식 이미지를 받을 수 없어 S3 호환 SeaweedFS를 쓴다.
+    image: chrislusf/seaweedfs:4.55
+    container_name: dprac-s3
+    command: server -s3 -s3.config=/etc/seaweedfs/s3.json -dir=/data
+    volumes:
+      - ./docker/s3/s3.json:/etc/seaweedfs/s3.json:ro
+    ports:
+      - "18333:8333"
+
+  app:
+    profiles: ["app"]
+    build: .
+    image: dprac-app:${APP_VERSION:-local}
+    container_name: dprac-app
+    env_file: .env.compose
+    environment:
+      APP_VERSION: ${APP_VERSION:-local}
+      APP_FORCE_UNHEALTHY: ${APP_FORCE_UNHEALTHY:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+      s3:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/healthz').status == 200 else 1)"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - static:/app/staticfiles
+
+  nginx:
+    profiles: ["app"]
+    image: nginx:1.27-alpine
+    container_name: dprac-nginx
+    depends_on:
+      - app
+    ports:
+      - "18080:80"
+    volumes:
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - static:/static:ro
+
+volumes:
+  static:

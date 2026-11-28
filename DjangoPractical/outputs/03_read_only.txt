@@ -1,0 +1,15 @@
+POST /api/v1/posts/  {"status": "published", "view_count": 999, "author": "bob", ...}
+HTTP 201
+{
+  "id": 1,
+  "title": "읽기 전용 필드",
+  "content": "",
+  "status": "draft",
+  "tags": [],
+  "author": "alice",
+  "view_count": 0,
+  "comment_count": 0,
+  "created_at": "<시각>",
+  "updated_at": "<시각>",
+  "published_at": null
+}

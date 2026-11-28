@@ -1,0 +1,6 @@
+$ scripts/deploy.sh v1
+[deploy] 새 버전 v1 빌드 (이전: 없음)
+[deploy] 마이그레이션
+[deploy] 앱 교체
+[deploy] 성공: v1 healthy
+exit=0

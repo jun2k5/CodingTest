@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python -m pytest *)",
+      "Bash(.venv/Scripts/python manage.py makemigrations *)",
+      "Bash(.venv/Scripts/python manage.py sqlmigrate *)",
+      "Bash(git diff *)",
+      "Bash(git status)"
+    ],
+    "ask": [
+      "Bash(.venv/Scripts/python manage.py migrate *)",
+      "Bash(git push *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(.venv/Scripts/python manage.py flush *)",
+      "Bash(rm -rf *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [{ "type": "command", "command": "python scripts/block_applied_migration_edit.py" }]
+      }
+    ]
+  }
+}

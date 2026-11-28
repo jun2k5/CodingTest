@@ -1,0 +1,7 @@
+# 신뢰한 프로젝트에서만 읽힌다. 개인 설정은 ~/.codex/config.toml
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp"]

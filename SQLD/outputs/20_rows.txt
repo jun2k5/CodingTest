@@ -1,0 +1,7 @@
+컬럼 지정 INSERT: 1개 행
+전체 컬럼 INSERT: 1개 행
+INSERT ... SELECT: 2개 행
+UPDATE(인사팀 10% 인상): 2개 행
+WHERE 없는 UPDATE: 12개 행
+DELETE: 4개 행
+MERGE: 4개 행

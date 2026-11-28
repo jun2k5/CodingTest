@@ -1,0 +1,2 @@
+ORA-01789: query block has incorrect number of result columns
+ORA-03048: SQL reserved word 'UNION' is not syntactically valid following '...DEPTNO = 10 ORDER BY JOB '

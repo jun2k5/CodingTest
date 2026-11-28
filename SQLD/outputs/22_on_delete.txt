@@ -1,0 +1,4 @@
+CASCADE_ROWS SETNULL_ROWS
+------------ ------------
+0            1
+(1개 행)

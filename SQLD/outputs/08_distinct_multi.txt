@@ -1,0 +1,11 @@
+DEPTNO JOB
+------ -------
+10     CEO
+10     DEV
+10     MANAGER
+20     MANAGER
+20     SALES
+30     HR
+30     MANAGER
+(null) DEV
+(8개 행)

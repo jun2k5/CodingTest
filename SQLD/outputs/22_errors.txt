@@ -1,0 +1,5 @@
+ORA-01400: cannot insert NULL into ("SQLD"."T_PARENT"."ID")
+ORA-02290: check constraint (SQLD.CK_T_QTY) violated
+ORA-00942: table or view "SQLD"."EMP" does not exist
+ORA-41900: missing DELETE privilege on "SQLD"."EMP"
+ORA-00942: table or view "SQLD"."EMP" does not exist

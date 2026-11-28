@@ -1,0 +1,5 @@
+COLUMN_NAME DATA_TYPE DATA_LENGTH NULLABLE
+----------- --------- ----------- --------
+ID          NUMBER    22          N
+NAME        VARCHAR2  20          N
+(2개 행)

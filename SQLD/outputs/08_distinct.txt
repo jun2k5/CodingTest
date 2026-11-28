@@ -1,0 +1,8 @@
+JOB
+-------
+CEO
+DEV
+HR
+MANAGER
+SALES
+(5개 행)

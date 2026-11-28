@@ -1,0 +1,1 @@
+ORA-01468: a predicate may reference only one outer-joined table

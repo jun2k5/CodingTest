@@ -1,0 +1,2 @@
+ORA-01086: savepoint 'B' never established in this session or is invalid
+ORA-00955: name is already used by an existing object

@@ -1,0 +1,2 @@
+ORA-25154: column part of USING clause cannot have qualifier
+ORA-25155: column used in NATURAL join cannot have qualifier

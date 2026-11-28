@@ -1,0 +1,3 @@
+COMMIT 전: 내 세션 1건, 다른 세션 0건
+COMMIT 후: 내 세션 1건, 다른 세션 1건
+INSERT → CREATE TABLE → ROLLBACK 후: 1건

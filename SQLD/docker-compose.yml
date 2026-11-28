@@ -1,0 +1,11 @@
+# SQLD 실습용 Oracle Database Free. 비밀번호는 로컬 전용 테스트 값이다.
+services:
+  oracle:
+    image: gvenzl/oracle-free:23-slim
+    container_name: sqld-oracle
+    environment:
+      ORACLE_PASSWORD: local-sys-pw
+      APP_USER: sqld
+      APP_USER_PASSWORD: sqld
+    ports:
+      - "15210:1521"

@@ -1,0 +1,7 @@
+LV ENAME  JOB
+-- ------ -------
+1  오신입 DEV
+2  강자바 DEV
+3  이개발 MANAGER
+4  김대표 CEO
+(4개 행)

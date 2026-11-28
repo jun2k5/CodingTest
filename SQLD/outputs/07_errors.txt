@@ -1,0 +1,2 @@
+ORA-02291: integrity constraint (SQLD.FK_ITEM_ORDER) violated - parent key not found
+ORA-02290: check constraint (SQLD.CK_ITEM_QTY) violated

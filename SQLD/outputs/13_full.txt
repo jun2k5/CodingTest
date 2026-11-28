@@ -1,0 +1,5 @@
+ENAME  DEPTNO DNAME
+------ ------ ------
+오신입 (null) (null)
+(null) 40     기획팀
+(2개 행)

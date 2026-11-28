@@ -1,0 +1,10 @@
+DEPTNO JOB     CNT SUM_SAL
+------ ------- --- -------
+20     MANAGER 1   5500
+20     SALES   3   8800
+20     (null)  4   14300
+30     HR      1   3200
+30     MANAGER 1   5000
+30     (null)  2   8200
+(null) (null)  6   22500
+(7개 행)

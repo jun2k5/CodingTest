@@ -1,0 +1,4 @@
+LP  RP    TR  LT    RT    TR_X REP
+--- ----- --- ----- ----- ---- ---
+007 AB*** SQL SQLxx xxSQL SQL  ABC
+(1개 행)

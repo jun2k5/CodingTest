@@ -1,0 +1,4 @@
+UP   LO   IC            SUB  SUB_NEG INS INS3
+---- ---- ------------- ---- ------- --- ----
+SQLD sqld Sql Developer TABA BASE    2   6
+(1개 행)

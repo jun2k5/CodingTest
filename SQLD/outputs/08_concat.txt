@@ -1,0 +1,4 @@
+EMP_JOB     CONCAT_NULL PLUS_NULL
+----------- ----------- ---------
+김대표(CEO) AB          (null)
+(1개 행)

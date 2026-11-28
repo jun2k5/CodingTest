@@ -1,0 +1,8 @@
+JOB     D10    D20    D30
+------- ------ ------ ------
+CEO     9000   (null) (null)
+DEV     12000  (null) (null)
+HR      (null) (null) 3200
+MANAGER 6000   5500   5000
+SALES   (null) 8800   (null)
+(5개 행)

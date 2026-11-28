@@ -1,0 +1,5 @@
+ORA-00947: not enough values
+ORA-01400: cannot insert NULL into ("SQLD"."DEPT"."DNAME")
+ORA-00001: unique constraint (SQLD.PK_DEPT) violated on table SQLD.DEPT columns (DEPTNO)
+ORA-02292: integrity constraint (SQLD.FK_EMP_DEPT) violated - child record found
+ORA-38104: Columns referenced in the ON Clause cannot be updated: "B"."EMPNO"

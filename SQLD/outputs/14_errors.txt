@@ -1,0 +1,2 @@
+ORA-01427: single-row subquery returns more than one row
+ORA-00904: "SAL": invalid identifier

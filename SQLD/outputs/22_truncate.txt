@@ -1,0 +1,4 @@
+AFTER_DELETE_ROLLBACK AFTER_TRUNCATE_ROLLBACK
+--------------------- -----------------------
+12                    0
+(1개 행)

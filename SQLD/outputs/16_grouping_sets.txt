@@ -1,0 +1,8 @@
+DEPTNO JOB     CNT
+------ ------- ---
+20     (null)  4
+30     (null)  2
+(null) HR      1
+(null) MANAGER 2
+(null) SALES   3
+(5개 행)

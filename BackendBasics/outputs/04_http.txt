@@ -1,0 +1,33 @@
+## 1. GET (요청 원문 → 응답 원문)
+> GET / HTTP/1.1[CRLF]
+> Host: lab.test[CRLF]
+> Connection: close[CRLF]
+> [CRLF]
+< HTTP/1.1 200 OK
+< Server: nginx/1.24.0 (Ubuntu)
+< Content-Type: text/html; charset=utf-8
+< Content-Length: 15
+< Connection: close
+< Accept-Ranges: bytes
+본문: ['<h1>hello</h1>']
+## 2. Host 헤더 없는 HTTP/1.1
+< HTTP/1.1 400 Bad Request
+## 3. HEAD: 헤더만
+< HTTP/1.1 200 OK
+< Server: nginx/1.24.0 (Ubuntu)
+< Content-Type: text/html; charset=utf-8
+< Content-Length: 13
+< Connection: close
+< Accept-Ranges: bytes
+본문: []
+## 4. 상태 코드 모음
+GET /new.html    → 200
+GET /old         → 301
+GET /nope        → 404
+POST /new.html   → 405
+DELETE /api/x    → 200
+## 5. 연결 하나로 요청 두 번(keep-alive)
+* Connected to lab.test (IP) port 8080
+* Connection #N to host lab.test left intact
+* Re-using existing connection with host lab.test
+* Connection #N to host lab.test left intact

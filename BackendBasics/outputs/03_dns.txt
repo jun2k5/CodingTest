@@ -1,0 +1,27 @@
+## 레코드 종류(example.com, 공개 리졸버 1.1.1.1, 값은 바뀔 수 있음)
+A     104.20.23.154 172.66.147.243 
+AAAA  2606:4700:10::6814:179a 2606:4700:10::ac42:93f3 
+NS    elliott.ns.cloudflare.com. hera.ns.cloudflare.com. 
+MX    0 . 
+TXT   "_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9" "v=spf1 -all" 
+## 같은 AAAA 질의를 컨테이너 기본 리졸버로
+nameserver 192.168.65.7
+AAAA 결과 줄 수: 0
+## +trace: 루트 → com → example.com 권한 서버 순서
+1. 1.1.1.1
+2. g.root-servers.net
+3. c.gtld-servers.net
+4. elliott.ns.cloudflare.com
+example.com. TTL=172800 NS hera.ns.cloudflare.com.
+example.com. TTL=172800 NS elliott.ns.cloudflare.com.
+example.com. TTL=300 A 172.66.147.243
+example.com. TTL=300 A 104.20.23.154
+## TTL: 캐시하는 리졸버에 2초 간격으로 두 번 조회
+1회 TTL 52
+2회 TTL 50
+## /etc/hosts가 DNS보다 먼저(getent는 nsswitch 순서를 따른다)
+127.0.0.1 api.lab.test
+dig 결과 줄 수: 0 (dig는 hosts 파일을 보지 않는다)
+hosts: files dns
+## 없는 이름
+status: NXDOMAIN

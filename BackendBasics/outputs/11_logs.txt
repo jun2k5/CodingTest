@@ -1,0 +1,16 @@
+## 1. 최근 로그(-u, -n)
+shopapp.service: Failed with result 'exit-code'.
+shopapp.service: Scheduled restart job, restart counter is at 1.
+Started shopapp.service - Shop practice app (BackendBasics).
+INFO pid=N listening 127.0.0.1:8000
+## 2. 우선순위로 거르기(-p err): 앱이 찍은 'ERROR' 줄이 있나
+## 3. 앱 로그 한 줄의 PRIORITY 필드
+PRIORITY= 6 MESSAGE= ERROR
+## 4. '<3>' 접두사로 쓰면 systemd가 우선순위로 읽는다
+결제 실패(접두사 있음)
+## 5. logrotate: create 방식 + 파일을 열어 둔 채 쓰는 프로세스
+app.log: 
+app.log.1: line 1 line 2 line 3 line 4 line 5 line 6 
+## 6. copytruncate 방식
+app.log: line 4 line 5 line 6 
+app.log.1: line 1 line 2 line 3 

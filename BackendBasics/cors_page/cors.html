@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>CORS 실습</title></head>
+<body>
+<pre id="out"></pre>
+<script>
+// 07편: 이 페이지의 출처(Origin)에서 http://localhost:8002 API를 부른다
+const API = "http://localhost:8002/api/cors/data/";
+const out = document.getElementById("out");
+const log = (s) => { out.textContent += s + "\n"; };
+async function run() {
+  log("페이지 출처: " + location.origin);
+  try {
+    const r = await fetch(API);
+    log("1. GET(쿠키 없이) → " + r.status + " " + JSON.stringify(await r.json()));
+  } catch (e) { log("1. GET(쿠키 없이) → 실패: " + e.name + ": " + e.message); }
+  try {
+    const r = await fetch(API, {credentials: "include"});
+    log("2. GET(credentials: include) → " + r.status + " " + JSON.stringify(await r.json()));
+  } catch (e) { log("2. GET(credentials: include) → 실패: " + e.name + ": " + e.message); }
+  try {
+    const r = await fetch(API, {method: "PUT", headers: {"Content-Type": "application/json"}, body: JSON.stringify({qty: 2})});
+    log("3. PUT JSON(사전 요청 필요, CSRF 토큰 없음) → " + r.status + " " + r.headers.get("Content-Type"));
+  } catch (e) { log("3. PUT JSON(사전 요청 필요, CSRF 토큰 없음) → 실패: " + e.name + ": " + e.message); }
+  try {
+    const t = await (await fetch("http://localhost:8002/api/cors/csrf/", {credentials: "include"})).json();
+    const r = await fetch(API, {method: "PUT", credentials: "include",
+      headers: {"Content-Type": "application/json", "X-CSRFToken": t.token}, body: JSON.stringify({qty: 2})});
+    log("4. PUT JSON + 쿠키 + X-CSRFToken → " + r.status + " " + JSON.stringify(await r.json()));
+  } catch (e) { log("4. PUT JSON + 쿠키 + X-CSRFToken → 실패: " + e.name + ": " + e.message); }
+  log("끝");
+}
+run();
+</script>
+</body></html>

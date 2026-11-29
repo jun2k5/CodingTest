@@ -1,0 +1,10 @@
+## DJANGO_DEBUG=0, 기본 SECRET_KEY로 manage.py check --deploy (Django 6.1.3)
+?: (mail.E001) Your MAILERS setting uses a development-only email backend in the 'default' entry (django.core.mail.backe
+?: (security.W004) You have not set a value for the SECURE_HSTS_SECONDS setting. If your entire site is served only over
+?: (security.W008) Your SECURE_SSL_REDIRECT setting is not set to True. Unless your site should be available over both S
+?: (security.W009) Your SECRET_KEY has less than 50 characters, less than 5 unique characters, or it's prefixed with 'dj
+?: (security.W012) SESSION_COOKIE_SECURE is not set to True. Using a secure-only session cookie makes it more difficult 
+?: (security.W016) You have 'django.middleware.csrf.CsrfViewMiddleware' in your MIDDLEWARE, but you have not set CSRF_CO
+System check identified 6 issues (0 silenced).
+## SECRET_KEY를 환경 변수로 넣은 뒤 W009 줄 수
+0

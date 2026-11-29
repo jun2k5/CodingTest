@@ -1,0 +1,12 @@
+## 기본 보안 헤더(미들웨어가 붙인다)
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin
+## CSRF: 다른 사이트에서 온 것처럼 토큰 없이 POST
+  /address/ (CSRF 보호) → 403
+  /vuln/address/ (csrf_exempt) → 200
+  alice 주문 주소: 공격자 주소
+## 토큰을 받아 헤더에 넣으면
+  /address/ (X-CSRFToken 포함) → 200
+  alice 주문 주소: 서울 A동

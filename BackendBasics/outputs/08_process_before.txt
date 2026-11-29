@@ -1,0 +1,20 @@
+## 1. 시그널 처리기가 있는 앱에 SIGTERM
+PID (앱) STAT=S python3 /lab/shopapp.py
+종료 코드=0
+INFO pid=(앱) listening 127.0.0.1:8000
+INFO pid=(앱) signal SIGTERM 받음, 정리 후 종료
+INFO pid=(앱) 종료 완료
+## 2. 처리기가 없는 프로세스: SIGTERM / SIGKILL / SIGINT
+sleep에 SIGTERM → 종료 코드=143 (128+15)
+/lab/08_process.sh: line 13:  1322 Killed                  sleep 60
+sleep에 SIGKILL → 종료 코드=137 (128+9)
+sleep에 SIGINT → 종료 코드=0 (128+2)
+## 3. 처리 중 요청이 있을 때 SIGTERM과 SIGKILL
+SIGTERM 중 /slow 응답=000
+앱 종료 코드=0
+SIGKILL 중 /slow 응답=000 curl종료=52
+/lab/08_process.sh: line 21:  1335 Killed                  python3 /lab/shopapp.py > /tmp/app.log
+앱 종료 코드=137
+## 4. 좀비: 부모가 wait하지 않은 자식
+Z    [python3] <defunct>
+waitpid 뒤: (사라짐)

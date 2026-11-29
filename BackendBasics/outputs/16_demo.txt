@@ -1,0 +1,18 @@
+## SQL 인젝션
+  입력: 원두
+    취약 SQL: SELECT name FROM shop_product WHERE name LIKE '%원두%'
+    취약 결과: ['에티오피아 원두']
+    안전 결과: ['에티오피아 원두'] / ORM: ['에티오피아 원두']
+  입력: ' OR '1'='1
+    취약 SQL: SELECT name FROM shop_product WHERE name LIKE '%' OR '1'='1%'
+    취약 결과: ['에티오피아 원두', '드립 필터', '숨김 상품']
+    안전 결과: [] / ORM: []
+  입력: %' UNION SELECT username || ':' || substr(password, 1, 30) FROM auth_user --
+    취약 SQL: SELECT name FROM shop_product WHERE name LIKE '%%' UNION SELECT username || ':' || substr(password, 1, 30) FROM auth_user --%'
+    취약 결과: ['alice:pbkdf2_sha256$1500000$AIqRsDlW', 'bob:pbkdf2_sha256$1500000$nYauArHa', '드립 필터', '숨김 상품', '에티오피아 원두']
+    안전 결과: [] / ORM: []
+## XSS
+  취약: <p>안녕하세요, <script>alert(document.cookie)</script></p>
+  안전: <p>안녕하세요, &lt;script&gt;alert(document.cookie)&lt;/script&gt;</p>
+  템플릿 자동 이스케이프: <p>&lt;script&gt;alert(document.cookie)&lt;/script&gt;</p>
+  |safe 필터: <p><script>alert(document.cookie)</script></p>

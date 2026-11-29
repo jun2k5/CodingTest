@@ -1,0 +1,4 @@
+# CSRF_TRUSTED_ORIGINS를 넣기 전, localhost:8001 페이지의 PUT(3번) 때 runserver 로그
+"OPTIONS /api/cors/data/ HTTP/1.1" 204
+Forbidden (Origin checking failed - http://localhost:8001 does not match any trusted origins.): /api/cors/data/
+"PUT /api/cors/data/ HTTP/1.1" 403

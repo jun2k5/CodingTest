@@ -1,0 +1,12 @@
+## IDOR: alice로 로그인해 주문 번호만 바꿔 요청
+  /vuln/orders/1/      → 200 {'id': 1, 'item': '원두 200g', 'amount': 18000, 'address': '서울 A동'}
+  /vuln/orders/2/      → 200 {'id': 2, 'item': '드립 필터', 'amount': 5000, 'address': '부산 B동'}
+  /orders/1/           → 200 {'id': 1, 'item': '원두 200g', 'amount': 18000, 'address': '서울 A동'}
+  /orders/2/           → 404 -
+## SSRF: 미리보기 기능에 내부 주소를 넣는다
+  취약: http://127.0.0.1:(포트)/admin → 200 관리자 전용 내부 페이지
+  취약: file:///(임시폴더)/bb_internal_config.txt → 200 INTERNAL_TOKEN=local-practice-0000
+  안전: http://127.0.0.1:(포트)/admin → 400 {'error': 'https만 허용'}
+  안전: file:///(임시폴더)/bb_internal_config.txt → 400 {'error': 'https만 허용'}
+  안전: https://localhost/admin → 400 {'error': '허용되지 않은 호스트: localhost'}
+  안전: https://example.com/ → 200 {'allowed': 'https://example.com/'}

@@ -1,0 +1,9 @@
+test_csrf_required ... ok
+test_fail_closed ... ok
+test_idor_vuln_leaks_and_safe_blocks ... ok
+test_login_lock_and_session_rotation ... ok
+test_sql_injection ... ok
+test_ssrf_check ... ok
+test_xss_escaped ... ok
+Ran 7 tests
+OK

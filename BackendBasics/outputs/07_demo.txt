@@ -1,0 +1,11 @@
+## Set-Cookie 속성(Django 기본값 포함)
+  theme: samesite 없음
+  pref: httponly, secure, samesite=Strict, max-age=3600
+  sessionid: httponly, samesite=Lax, max-age=1209600
+## 쿠키에는 세션 ID만, 값은 서버 DB에
+  쿠키 sessionid 길이=32
+  DB에 저장된 세션 데이터={'visited': True}
+## CORS 응답 헤더(서버 쪽)
+  Origin=http://localhost:8001 → 상태 200, Allow-Origin=http://localhost:8001
+  Origin=http://evil.example → 상태 200, Allow-Origin=(없음)
+  사전 요청(OPTIONS) → 상태 204, Allow-Methods=GET, PUT, Max-Age=600

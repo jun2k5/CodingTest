@@ -1,0 +1,18 @@
+nginx: the configuration file nginx.conf syntax is ok
+nginx: configuration file nginx.conf test is successful
+## 1. 정상: 앱이 받은 X-Forwarded-For
+앱이 본 X-Forwarded-For = 1.2.3.4, 127.0.0.1
+## 2. 앱 직접 접속은 외부에서 막힌다(앱은 127.0.0.1에만 바인딩)
+0.0.0.0:80
+127.0.0.1:8000
+## 3. 앱을 멈추면
+상태=502
+## 4. 앱이 느리면(/slow 5초, proxy_read_timeout 2초)
+상태=504 걸린 시간=2.0초
+## 5. access log(upstream 정보)
+127.0.0.1 "GET / HTTP/1.1" 200 up=127.0.0.1:8000 up_status=200 rt=X urt=X
+127.0.0.1 "GET / HTTP/1.1" 502 up=127.0.0.1:8000 up_status=502 rt=X urt=X
+127.0.0.1 "GET /slow HTTP/1.1" 504 up=127.0.0.1:8000 up_status=504 rt=X urt=X
+## 6. error log
+[error] connect() failed (111: Connection refused) while connecting to upstream
+[error] upstream timed out (110: Connection timed out) while reading response header from upstream

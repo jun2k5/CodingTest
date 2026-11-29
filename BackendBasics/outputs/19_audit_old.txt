@@ -1,0 +1,8 @@
+## 1. 오래된 버전 고정(requirements-old.txt): django==4.2.0, requests==2.25.0
+django 4.2.0: 고유 취약점 ID 51개
+requests 2.25.0: 고유 취약점 ID 4개
+## 2. 방금 만든 가상환경(.venv) 전체
+pip 25.2: 고유 취약점 ID 6개 (venv에 들어 있던 pip)
+## 3. pip를 올린 뒤
+pip 26.3
+No known vulnerabilities found

@@ -1,0 +1,19 @@
+# 실행마다 다름: 컨테이너가 보는 메모리와 디스크
+       total used available
+Mem: 15849 1098 14751
+Filesystem Size Used Avail Use%
+overlay 1007G 40G 916G 5%
+## 1. 디스크가 꽉 차면(5MB tmpfs)
+dd: error writing '/mnt/small/big': No space left on device
+5242880 bytes (5.2 MB, 5.0 MiB) copied
+사용률 100%
+## 2. 지웠는데 공간이 안 돌아온다: 열려 있는 파일
+rm 뒤 ls: 0개 파일, 사용률 80%
+/mnt/small/app.log (deleted)
+프로세스 종료 뒤 사용률 0%
+## 3. 파일 디스크립터 한도
+soft=1048576 hard=1048576
+열린 파일 29개에서: Too many open files (errno 24)
+## 4. systemd 서비스의 한도(같은 컨테이너)
+LimitNOFILE=1048576
+LimitNOFILESoft=1024

@@ -1,0 +1,26 @@
+## 1. 서비스 계정
+uid=N(appuser) gid=N(appuser) groups=N(appuser)
+appuser:/home/appuser:/usr/sbin/nologin
+## 2. 기본 umask와 새 파일 권한
+0022
+-rw-r--r-- default.txt
+drwxr-xr-x default_dir
+-rw------- private.txt
+## 3. 비밀 설정 파일: root 소유 644 → appuser가 읽을 수 있다
+appuser 읽기: 성공
+deploy 읽기: 성공
+## 4. 640 + 그룹 appuser: 앱만 읽는다
+-rw-r----- root:appuser secret.env
+appuser 읽기: 성공
+deploy 읽기: secret.env: Permission denied
+## 5. 디렉터리의 x 권한: 목록(r)과 통과(x)는 다르다
+r만 있을 때 ls: a.txt
+r만 있을 때 cat: cat: /srv/shop/data/a.txt: Permission denied
+x만 있을 때 ls: ls: cannot open directory '/srv/shop/data': Permission denied
+x만 있을 때 cat: hi
+## 6. 쓰기 권한 없는 디렉터리의 파일 지우기
+파일이 666이어도: rm: cannot remove '/srv/shop/data/a.txt': Permission denied
+## 7. sudo 규칙: deploy는 서비스 재시작만
+sudoers.d/deploy: parsed OK
+(root) NOPASSWD: /usr/bin/systemctl restart shopapp
+sudo: a password is required

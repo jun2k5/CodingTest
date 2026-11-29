@@ -1,0 +1,21 @@
+## 1. 정적 CSS: 검증용 ETag·Last-Modified + max-age
+HTTP/1.1 200 OK
+Last-Modified: (날짜)
+ETag: "(ETag값)"
+Expires: (날짜)
+Cache-Control: max-age=3600
+# 실행마다 다름: ETag 원값과 파일 수정 시각(초)·크기의 16진수
+ETag="6b0ba3b8-16"
+mtime=6b0ba3b8 size=16
+## 2. 같은 ETag로 조건부 요청(If-None-Match)
+상태=304 본문=0바이트
+## 3. 같은 초 안에, 같은 길이로 내용만 바꾼 뒤 같은 ETag로 다시
+상태=304 본문=0바이트
+## 4. 1초 뒤 다시 바꾼 다음 같은 ETag로
+상태=200 본문=22바이트
+## 5. If-Modified-Since: 먼 미래 날짜 / Last-Modified와 같은 값
+미래 날짜=200
+같은 값=200
+## 6. API: no-store
+HTTP/1.1 200 OK
+Cache-Control: no-store

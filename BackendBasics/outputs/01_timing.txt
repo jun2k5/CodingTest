@@ -1,0 +1,4 @@
+# 실행마다 다름
+dns=0.002750s tcp=0.048754s tls=0.089183s first_byte=0.128461s total=0.128502s
+dns=0.002010s tcp=0.047889s tls=0.091648s first_byte=0.133160s total=0.133202s
+dns=0.002260s tcp=0.044583s tls=0.085466s first_byte=0.124200s total=0.124242s

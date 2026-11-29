@@ -1,0 +1,6 @@
+## 4. 해시 고정: 맞는 해시
+설치 계획 성공(--dry-run, 종료 코드 0)
+## 5. 다른 해시를 적으면
+ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have upda
+        Expected sha256 (해시)
+             Got        (해시)

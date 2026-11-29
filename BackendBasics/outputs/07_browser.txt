@@ -1,0 +1,11 @@
+# Chrome에서 cors.html을 두 출처로 열었을 때 페이지에 찍힌 결과(값을 줄별로 대조해 확인)
+페이지 출처: http://localhost:8001
+1. GET(쿠키 없이) → 200 {"data":"교차 출처 응답","cookie_sent":false}
+2. GET(credentials: include) → 200 {"data":"교차 출처 응답","cookie_sent":true}
+3. PUT JSON(사전 요청 필요, CSRF 토큰 없음) → 403 text/html; charset=utf-8
+4. PUT JSON + 쿠키 + X-CSRFToken → 200 {"updated":{"qty":2}}
+페이지 출처: http://127.0.0.1:8001
+1. GET(쿠키 없이) → 실패: TypeError: Failed to fetch
+2. GET(credentials: include) → 실패: TypeError: Failed to fetch
+3. PUT JSON(사전 요청 필요, CSRF 토큰 없음) → 실패: TypeError: Failed to fetch
+4. PUT JSON + 쿠키 + X-CSRFToken → 실패: TypeError: Failed to fetch

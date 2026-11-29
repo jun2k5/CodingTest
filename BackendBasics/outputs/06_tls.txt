@@ -1,0 +1,21 @@
+## 1. 서버 인증서 내용
+subject=CN = lab.test
+issuer=CN = Lab Test CA
+X509v3 Subject Alternative Name: 
+DNS:lab.test, DNS:localhost
+## 2. CA를 모르는 클라이언트
+curl 종료 코드=60
+(60) SSL certificate problem: unable to get local issuer certificate
+## 3. 실습 CA를 신뢰하도록 지정(--cacert)
+상태=200
+## 4. 인증서에 없는 이름(wrong.test)으로 접속
+(60) SSL: no alternative certificate subject name matches target host name 'wrong.test'
+## 5. 서버는 TLS 1.3만 허용, 클라이언트는 1.2까지만
+(35) OpenSSL/3.0.13: error:0A00042E:SSL routines::tlsv1 alert protocol version
+## 6. 협상 결과(openssl s_client)
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN = lab.test
+Verification: OK
+## 7. 체인 검증
+server.crt: OK

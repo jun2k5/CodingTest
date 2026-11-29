@@ -1,0 +1,11 @@
+# runserver 로그: localhost:8001 페이지 → 127.0.0.1:8001 페이지 순서
+"GET /api/cors/data/ HTTP/1.1" 200
+"GET /api/cors/data/ HTTP/1.1" 200
+Forbidden (CSRF cookie not set.): /api/cors/data/
+"PUT /api/cors/data/ HTTP/1.1" 403
+"GET /api/cors/csrf/ HTTP/1.1" 200
+"PUT /api/cors/data/ HTTP/1.1" 200
+"GET /api/cors/data/ HTTP/1.1" 200
+"GET /api/cors/data/ HTTP/1.1" 200
+"OPTIONS /api/cors/data/ HTTP/1.1" 204
+"GET /api/cors/csrf/ HTTP/1.1" 200

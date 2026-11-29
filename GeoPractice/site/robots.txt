@@ -1,0 +1,19 @@
+# 숲길 커피(가상) robots.txt - GEO 실습용
+# 검색·답변용 크롤러는 허용, 모델 학습용 수집은 막는 예시
+
+User-agent: *
+Disallow: /cart/
+Allow: /
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+Disallow: /cart/
+Allow: /
+
+Sitemap: https://forest-coffee.example/sitemap.xml

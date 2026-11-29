@@ -1,0 +1,8 @@
+172.23.0.1 - - [시간] "GET /robots.txt HTTP/1.1" 200 416 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.4; robots.txt; +https://openai.com/searchbot"
+172.23.0.1 - - [시간] "GET /guides/hand-drip-ratio.html HTTP/1.1" 200 2121 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; +https://openai.com/searchbot"
+172.23.0.1 - - [시간] "GET /robots.txt HTTP/1.1" 200 416 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.4; +https://openai.com/gptbot"
+172.23.0.1 - - [시간] "GET /beans/ethiopia-yirgacheffe.html HTTP/1.1" 200 2194 "-" "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot"
+172.23.0.1 - - [시간] "GET /llms.txt HTTP/1.1" 200 1006 "-" "Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)"
+172.23.0.1 - - [시간] "GET /faq.html HTTP/1.1" 200 1576 "-" "Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)"
+172.23.0.1 - - [시간] "GET / HTTP/1.1" 200 1270 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+172.23.0.1 - - [시간] "GET /cart/checkout HTTP/1.1" 404 153 "-" "Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)"

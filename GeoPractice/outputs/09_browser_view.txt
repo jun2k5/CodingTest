@@ -1,0 +1,4 @@
+# Chrome에서 http://localhost:8088/js-only.html 을 연 뒤 document.body.innerText
+원두 목록
+에티오피아 예가체프 200g: 18,000원
+콜롬비아 수프리모 200g: 16,000원

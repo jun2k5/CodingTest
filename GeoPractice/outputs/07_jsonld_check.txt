@@ -1,0 +1,18 @@
+== site/index.html
+  [WebSite] 통과
+== site/beans/ethiopia-yirgacheffe.html
+  [Product] 통과
+  [BreadcrumbList] 통과
+== site/guides/hand-drip-ratio.html
+  [Article] 통과
+== site/faq.html
+  [FAQPage] 참고: Google FAQ 리치 결과는 2026-05-07부터 표시되지 않는다(schema.org 어휘로는 유효)
+== site/about.html
+  [Organization] 통과
+== site/guides/hand-drip-ratio-before.html
+  [-] 참고: JSON-LD 없음
+== examples/broken-product.html
+  [Product] 참고: 권장 속성 없음: image, description, sku, brand
+  [Product] 오류: 본문에 보이지 않는 값: offers.price=15000
+  [Product] 오류: 본문에 보이지 않는 값: aggregateRating.ratingValue=4.9
+  [블록 2] 오류: JSON 문법 오류: Illegal trailing comma before end of array (줄 7, 열 67)

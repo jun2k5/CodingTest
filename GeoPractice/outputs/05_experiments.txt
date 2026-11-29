@@ -1,0 +1,18 @@
+1. 전체 UA 문자열을 넘기면
+  agent='Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.4; +https://openai.com/gptbot' path=/
+  robotparser=True  RFC 9309=True
+   토큰만 넘기면
+  agent='GPTBot' path=/
+  robotparser=False  RFC 9309=False
+2. 전용 그룹이 있으면 * 그룹은 무시된다
+  agent='OAI-SearchBot' path=/cart/checkout
+  robotparser=True  RFC 9309=True
+3. Disallow가 먼저, 더 긴 Allow가 뒤
+  agent='AnyBot' path=/guides/hand-drip-ratio.html
+  robotparser=False  RFC 9309=True  <- 다름
+4. 토큰 일부만 적은 그룹
+  agent='ClaudeBot' path=/
+  robotparser=False  RFC 9309=True  <- 다름
+5. 와일드카드와 $
+  agent='AnyBot' path=/menu.pdf
+  robotparser=True  RFC 9309=False  <- 다름

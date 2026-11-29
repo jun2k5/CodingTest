@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>원두 목록 | 숲길 커피</title>
+</head>
+<body>
+<div id="app">불러오는 중...</div>
+<script>
+  // 브라우저에서만 목록이 그려진다. 자바스크립트를 실행하지 않는 크롤러는 "불러오는 중..."만 본다.
+  const beans = [
+    {name: "에티오피아 예가체프 200g", price: 18000},
+    {name: "콜롬비아 수프리모 200g", price: 16000}
+  ];
+  document.getElementById("app").innerHTML =
+    "<h1>원두 목록</h1><ul>" + beans.map(b => `<li>${b.name}: ${b.price.toLocaleString()}원</li>`).join("") + "</ul>";
+</script>
+</body>
+</html>

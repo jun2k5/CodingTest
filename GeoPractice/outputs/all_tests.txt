@@ -1,0 +1,18 @@
+test_after_has_answer_first (test_tools.AuditTest.test_after_has_answer_first) ... ok
+test_broken_example (test_tools.JsonLdTest.test_broken_example) ... ok
+test_product_needs_offer_or_rating (test_tools.JsonLdTest.test_product_needs_offer_or_rating) ... ok
+test_site_pages_have_no_errors (test_tools.JsonLdTest.test_site_pages_have_no_errors) ... ok
+test_generated_is_valid (test_tools.LlmsTxtTest.test_generated_is_valid) ... ok
+test_validate_catches_missing_h1 (test_tools.LlmsTxtTest.test_validate_catches_missing_h1) ... ok
+test_classify (test_tools.LogTest.test_classify) ... ok
+test_evaluate (test_tools.MeasureTest.test_evaluate) ... ok
+test_wilson_bounds (test_tools.MeasureTest.test_wilson_bounds) ... ok
+test_longest_match_wins (test_tools.RobotsTest.test_longest_match_wins) ... ok
+test_site_policy (test_tools.RobotsTest.test_site_policy) ... ok
+test_specific_group_replaces_star (test_tools.RobotsTest.test_specific_group_replaces_star) ... ok
+test_wildcard_and_end (test_tools.RobotsTest.test_wildcard_and_end) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.008s
+
+OK

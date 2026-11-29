@@ -1,0 +1,11 @@
+크롤러                /                            /guides/hand-drip-ratio.html /cart/checkout              
+Googlebot          허용                           허용                           차단                           # Google 검색(AI Overviews 포함)
+Google-Extended    차단                           차단                           차단                           # Gemini 학습·그라운딩 사용 여부
+Bingbot            허용                           허용                           차단                           # Bing 검색·Copilot
+OAI-SearchBot      허용                           허용                           차단                           # ChatGPT 검색
+GPTBot             차단                           차단                           차단                           # OpenAI 모델 학습
+ChatGPT-User       허용                           허용                           차단                           # ChatGPT 사용자 요청 방문
+PerplexityBot      허용                           허용                           차단                           # Perplexity 검색
+ClaudeBot          차단                           차단                           차단                           # Anthropic 모델 학습
+Claude-SearchBot   허용                           허용                           차단                           # Claude 검색
+Sitemap: ['https://forest-coffee.example/sitemap.xml']

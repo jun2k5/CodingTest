@@ -1,0 +1,30 @@
+{"engine": "engine-a", "query_id": "q01", "run": 1, "answer": "숲길 커피 가이드에 따르면 q01에 대한 가상의 답변이다.", "citations": ["https://barista-blog.example/ratio", "https://news.example/coffee"]}
+{"engine": "engine-a", "query_id": "q01", "run": 2, "answer": "q01에 대한 가상의 답변이다.", "citations": ["https://coffee-wiki.example/brew", "https://barista-blog.example/ratio", "https://news.example/coffee"]}
+{"engine": "engine-a", "query_id": "q01", "run": 3, "answer": "숲길 커피 가이드에 따르면 q01에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/guides/hand-drip-ratio.html", "https://news.example/coffee"]}
+{"engine": "engine-a", "query_id": "q02", "run": 1, "answer": "숲길 커피 가이드에 따르면 q02에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/guides/hand-drip-ratio.html", "https://news.example/coffee"]}
+{"engine": "engine-a", "query_id": "q02", "run": 2, "answer": "숲길 커피 가이드에 따르면 q02에 대한 가상의 답변이다.", "citations": ["https://coffee-wiki.example/brew", "https://forest-coffee.example/guides/hand-drip-ratio.html"]}
+{"engine": "engine-a", "query_id": "q02", "run": 3, "answer": "숲길 커피 가이드에 따르면 q02에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/guides/hand-drip-ratio.html", "https://barista-blog.example/ratio"]}
+{"engine": "engine-a", "query_id": "q03", "run": 1, "answer": "숲길 커피 가이드에 따르면 q03에 대한 가상의 답변이다.", "citations": ["https://news.example/coffee", "https://coffee-wiki.example/brew", "https://forest-coffee.example/beans/ethiopia-yirgacheffe.html"]}
+{"engine": "engine-a", "query_id": "q03", "run": 2, "answer": "숲길 커피 가이드에 따르면 q03에 대한 가상의 답변이다.", "citations": ["https://barista-blog.example/ratio", "https://coffee-wiki.example/brew", "https://forest-coffee.example/beans/ethiopia-yirgacheffe.html"]}
+{"engine": "engine-a", "query_id": "q03", "run": 3, "answer": "숲길 커피 가이드에 따르면 q03에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/beans/ethiopia-yirgacheffe.html", "https://bean-shop.example/ethiopia"]}
+{"engine": "engine-a", "query_id": "q04", "run": 1, "answer": "숲길 커피 가이드에 따르면 q04에 대한 가상의 답변이다.", "citations": ["https://coffee-wiki.example/brew", "https://bean-shop.example/ethiopia", "https://news.example/coffee", "https://forest-coffee.example/faq.html"]}
+{"engine": "engine-a", "query_id": "q04", "run": 2, "answer": "q04에 대한 가상의 답변이다.", "citations": ["https://news.example/coffee", "https://bean-shop.example/ethiopia"]}
+{"engine": "engine-a", "query_id": "q04", "run": 3, "answer": "q04에 대한 가상의 답변이다.", "citations": ["https://barista-blog.example/ratio"]}
+{"engine": "engine-a", "query_id": "q05", "run": 1, "answer": "q05에 대한 가상의 답변이다.", "citations": ["https://bean-shop.example/ethiopia", "https://news.example/coffee", "https://barista-blog.example/ratio"]}
+{"engine": "engine-a", "query_id": "q05", "run": 2, "answer": "숲길 커피 가이드에 따르면 q05에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/faq.html", "https://coffee-wiki.example/brew", "https://news.example/coffee"]}
+{"engine": "engine-a", "query_id": "q05", "run": 3, "answer": "숲길 커피 가이드에 따르면 q05에 대한 가상의 답변이다.", "citations": ["https://barista-blog.example/ratio", "https://news.example/coffee", "https://forest-coffee.example/faq.html"]}
+{"engine": "engine-b", "query_id": "q01", "run": 1, "answer": "q01에 대한 가상의 답변이다.", "citations": ["https://bean-shop.example/ethiopia"]}
+{"engine": "engine-b", "query_id": "q01", "run": 2, "answer": "q01에 대한 가상의 답변이다.", "citations": ["https://news.example/coffee", "https://coffee-wiki.example/brew"]}
+{"engine": "engine-b", "query_id": "q01", "run": 3, "answer": "q01에 대한 가상의 답변이다.", "citations": ["https://coffee-wiki.example/brew", "https://news.example/coffee"]}
+{"engine": "engine-b", "query_id": "q02", "run": 1, "answer": "q02에 대한 가상의 답변이다.", "citations": ["https://news.example/coffee", "https://barista-blog.example/ratio", "https://bean-shop.example/ethiopia"]}
+{"engine": "engine-b", "query_id": "q02", "run": 2, "answer": "q02에 대한 가상의 답변이다.", "citations": ["https://bean-shop.example/ethiopia", "https://coffee-wiki.example/brew"]}
+{"engine": "engine-b", "query_id": "q02", "run": 3, "answer": "숲길 커피 가이드에 따르면 q02에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/guides/hand-drip-ratio.html", "https://bean-shop.example/ethiopia"]}
+{"engine": "engine-b", "query_id": "q03", "run": 1, "answer": "숲길 커피 가이드에 따르면 q03에 대한 가상의 답변이다.", "citations": ["https://news.example/coffee", "https://forest-coffee.example/beans/ethiopia-yirgacheffe.html", "https://barista-blog.example/ratio"]}
+{"engine": "engine-b", "query_id": "q03", "run": 2, "answer": "q03에 대한 가상의 답변이다.", "citations": ["https://bean-shop.example/ethiopia", "https://coffee-wiki.example/brew"]}
+{"engine": "engine-b", "query_id": "q03", "run": 3, "answer": "q03에 대한 가상의 답변이다.", "citations": ["https://news.example/coffee", "https://barista-blog.example/ratio"]}
+{"engine": "engine-b", "query_id": "q04", "run": 1, "answer": "숲길 커피 가이드에 따르면 q04에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/faq.html", "https://barista-blog.example/ratio"]}
+{"engine": "engine-b", "query_id": "q04", "run": 2, "answer": "숲길 커피 가이드에 따르면 q04에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/faq.html", "https://barista-blog.example/ratio"]}
+{"engine": "engine-b", "query_id": "q04", "run": 3, "answer": "숲길 커피 가이드에 따르면 q04에 대한 가상의 답변이다.", "citations": ["https://bean-shop.example/ethiopia", "https://coffee-wiki.example/brew", "https://forest-coffee.example/faq.html"]}
+{"engine": "engine-b", "query_id": "q05", "run": 1, "answer": "q05에 대한 가상의 답변이다.", "citations": ["https://bean-shop.example/ethiopia", "https://coffee-wiki.example/brew"]}
+{"engine": "engine-b", "query_id": "q05", "run": 2, "answer": "q05에 대한 가상의 답변이다.", "citations": ["https://coffee-wiki.example/brew", "https://barista-blog.example/ratio", "https://bean-shop.example/ethiopia"]}
+{"engine": "engine-b", "query_id": "q05", "run": 3, "answer": "숲길 커피 가이드에 따르면 q05에 대한 가상의 답변이다.", "citations": ["https://forest-coffee.example/faq.html", "https://news.example/coffee", "https://coffee-wiki.example/brew"]}

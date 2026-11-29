@@ -1,0 +1,19 @@
+JSON-LD 블록 2개
+- @type=Product, @context=https://schema.org
+  @type: Product
+  name: 에티오피아 예가체프 200g
+  description: 워시드 가공한 에티오피아 예가체프 원두를 라이트 로스팅했다.
+  sku: FC-ETH-200
+  brand: (Brand)
+      @type: Brand
+      name: 숲길 커피
+  image: https://forest-coffee.example/img/ethiopia.jpg
+  offers: (Offer)
+      @type: Offer
+      price: 18000
+      priceCurrency: KRW
+      availability: https://schema.org/InStock
+      url: https://forest-coffee.example/beans/ethiopia-yirgacheffe.html
+- @type=BreadcrumbList, @context=https://schema.org
+  @type: BreadcrumbList
+  itemListElement: 목록 3개

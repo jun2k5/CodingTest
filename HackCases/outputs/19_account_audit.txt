@@ -1,0 +1,2 @@
+old-vpn: MFA 없음, 90일 미사용
+contractor: MFA 없음, 유출 뒤 비밀번호 미변경

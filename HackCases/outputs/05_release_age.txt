@@ -1,0 +1,2 @@
+fresh-lib: 공개 7일 미만
+fresh-lib: 허용하지 않은 설치 스크립트

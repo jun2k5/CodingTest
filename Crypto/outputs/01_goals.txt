@@ -1,0 +1,3 @@
+CTR 원문     : to=alice&amount=00010
+CTR 변조 복호: to=alice&amount=99999 (오류 없이 복호됨)
+GCM 변조 복호: InvalidTag (변조를 알아챔)

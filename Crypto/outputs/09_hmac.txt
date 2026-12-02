@@ -1,0 +1,3 @@
+직접 구현 == hmac 모듈: True
+비교 횟수로 맞힌 앞 4바이트: 545213c3 | 실제: 545213c3
+compare_digest 결과: True

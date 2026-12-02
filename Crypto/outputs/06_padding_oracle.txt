@@ -1,0 +1,3 @@
+서버 응답만으로 복원: b'user=kim;role=admin;exp=2026\x04\x04\x04\x04'
+서버 호출 횟수: 2366 | 키 사용: 없음
+AEAD 서버 응답 종류: {'invalid token'}

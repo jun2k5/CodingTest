@@ -1,0 +1,4 @@
+c1 xor c2 == p1 xor p2: True
+crib 'attack' → p2 앞부분: meet m
+같은 seed로 random 토큰 재현: True
+secrets.token_urlsafe(32) 길이: 43 글자

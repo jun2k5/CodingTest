@@ -1,0 +1,5 @@
+SAN: ['api.local.test']
+정상          : 통과: CN=api.local.test → CN=Demo Intermediate → CN=Demo Root CA
+다른 이름     : 실패: validation failed: leaf certificate has no matching subjectAltName for admin.local.test (encountered processin
+중간 인증서 빠짐: 실패: validation failed: candidates exhausted: all candidates exhausted with no interior errors
+CA 아닌 발급자 : 실패: validation failed: candidates exhausted: basicConstraints.cA must be asserted in a CA certificate

@@ -1,0 +1,6 @@
+AESGCM: 평문 14바이트 → 저장 42바이트 (nonce 12 + 암호문 14 + 태그 16)
+ChaCha20Poly1305: 평문 14바이트 → 저장 42바이트 (nonce 12 + 암호문 14 + 태그 16)
+연관 데이터가 다르면: InvalidTag
+nonce 재사용 시 c1⊕c2 == p1⊕p2: True
+p1을 알면 p2 복원: b'salary=9900000'
+GCM-SIV 같은 nonce·같은 평문 → 같은 암호문: True | 다른 평문 → 관계 노출 없음: True

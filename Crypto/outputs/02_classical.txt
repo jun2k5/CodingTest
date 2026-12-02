@@ -1,0 +1,5 @@
+카이사르 키 추정: 7 | 앞부분: the server stores every session token in
+키 길이 1 가정 평균 일치 지수: 0.0461
+키 길이 3 가정 평균 일치 지수: 0.0556
+키 길이 6 가정 평균 일치 지수: 0.0672
+비즈네르 키 추정: secret | 앞부분: theserverstoreseverysessiontokeninmemory

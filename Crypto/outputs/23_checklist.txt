@@ -1,0 +1,10 @@
+  3행: 코드에 키 하드코딩 → 비밀 저장소·KMS
+  4행: 보안 값에 random 사용 → secrets
+  5행: 비밀번호에 빠른 해시 → Argon2id·scrypt·PBKDF2
+  6행: ECB 모드 → AEAD(AES-GCM 등)
+  7행: 고정 nonce 의심 → 메시지마다 새 nonce
+  8행: == 로 MAC 비교 → hmac.compare_digest
+ 10행: jwt.decode에 algorithms 없음 → 허용 목록 지정
+ 11행: 인증서 검증 끔
+ 12행: RSA 키 2048비트 미만
+발견 9 건 / 검사한 줄 14

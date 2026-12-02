@@ -1,0 +1,4 @@
+협상 버전: TLSv1.3 | 스위트: TLS_AES_256_GCM_SHA384 (256비트)
+다른 이름으로 접속: Hostname mismatch, certificate is not valid for 'admin.local.test'.
+TLS 1.2로 낮춘 경우: TLSv1.2 | 스위트: ECDHE-ECDSA-AES256-GCM-SHA384 (키 교환·서명 방식이 이름에 들어 있다)
+OpenSSL: OpenSSL 3.0.18 30 Sep 2025

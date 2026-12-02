@@ -1,0 +1,5 @@
+JWS 부분 수: 3 | 검증: {'sub': '42', 'role': 'user'}
+JWS 페이로드는 서명만 있고 누구나 읽힘: {"sub": "42", "role": "user"}
+alg=none 위조, 잘못된 검증: {'sub': '42', 'role': 'admin'}
+alg=none 위조, 허용 목록 검증: alg not allowed
+JWE 부분 수: 5 | 암호문을 디코드해도 'ssn'이 보이나: False

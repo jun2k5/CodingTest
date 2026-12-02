@@ -1,0 +1,4 @@
+Ed25519 서명 크기: 64 바이트 | 같은 메시지 다시 서명해도 같음: True
+다른 메시지 검증: InvalidSignature
+직접 구현 ECDSA 검증: True | 두 서명의 r 같음: True
+서명 두 개로 개인 키 복원: True

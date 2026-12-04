@@ -1,0 +1,4 @@
+ok category='결제' urgency=4 order_id='A-1029'
+보낸 스키마의 urgency: {'type': 'integer', 'description': '1(낮음)~5(높음)\n\n{maximum: 5, minimum: 1}', 'title': 'Urgency'}
+additionalProperties: False | required: ['category', 'urgency', 'order_id']
+검증 실패: 거절이나 잘림일 수 있으니 결과를 쓰지 않는다

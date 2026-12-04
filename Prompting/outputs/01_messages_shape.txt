@@ -1,0 +1,12 @@
+요청 최상위 키: ['max_tokens', 'messages', 'model', 'system']
+messages 역할 순서: ['user', 'assistant', 'user']
+마지막 user 블록: {
+ "role": "user",
+ "content": [
+  {
+   "type": "text",
+   "text": "배포 절차만 요약해 줘."
+  }
+ ]
+}
+응답 stop_reason: end_turn | 텍스트: [가상 응답] 배포 절차는 세 단계다.

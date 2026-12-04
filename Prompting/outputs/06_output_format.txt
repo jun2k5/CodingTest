@@ -1,0 +1,3 @@
+요청 수: 2 | 최종 max_tokens: 1200 | stop_reason: stop_sequence | 멈춘 문자열: '\nEND'
+형식 검사: {'문단 수': 2, '문단별 문장 수': [1, 3], '마크다운': False}
+assistant 턴으로 끝나는 요청(prefill)이 있었나: False

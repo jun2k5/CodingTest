@@ -1,0 +1,3 @@
+요청 수: 3 | custom_id: ['review-001', 'review-002', 'review-003']
+custom_id로 맞춘 결과: {'review-003': '중립', 'review-002': '실패(errored)', 'review-001': '긍정'}
+표준 대비 비용: 50% (Batch API 문서 기준)

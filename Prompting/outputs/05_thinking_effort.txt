@@ -1,0 +1,7 @@
+분류: thinking={'type': 'adaptive'} effort=low
+요약: thinking={'type': 'adaptive'} effort=medium
+설계 검토: thinking={'type': 'adaptive'} effort=high
+응답 블록 종류: ['thinking', 'text'] | thinking 텍스트 길이(display 기본값 omitted): 0
+최종 답: [가상 응답] 캐시 계층이 두 개라 무효화 순서를 정해야 한다.
+두 번째 요청에 thinking 블록이 그대로 있나: True
+budget_tokens를 쓴 곳: False

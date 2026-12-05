@@ -1,0 +1,3 @@
+cdn.example.com: 정상
+old-campaign.example.net: 만료됨 → 즉시 제거, 소유 확인이 오래됨
+partner.example.org: 만료 36일 전, 소유 확인이 오래됨

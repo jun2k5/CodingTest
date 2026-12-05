@@ -1,0 +1,7 @@
+허용                     src/app.py
+사람 승인 필요(권한·실행 설정)     .vscode/settings.json
+사람 승인 필요(권한·실행 설정)     .cursor/mcp.json
+사람 승인 필요(권한·실행 설정)     .github/workflows/release.yml
+거부(절대 경로·상위 경로)        docs/../.git/hooks/pre-commit
+사람 승인 필요(권한·실행 설정)     config/.env
+거부(절대 경로·상위 경로)        /home/user/.bashrc

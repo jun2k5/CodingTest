@@ -1,0 +1,3 @@
+메일 비서: A=['read_inbox'] B=['read_inbox'] C=['send_email'] → 셋 다 해당 → 설계 변경 또는 사람 승인 필요
+문서 요약기: A=['fetch_url'] B=[] C=[] → 통과
+사내 검색 + 답장 초안: A=[] B=['search_wiki'] C=[] → 통과

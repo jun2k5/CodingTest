@@ -1,0 +1,4 @@
+{'label': '배송', 'reason': '도착 예정일 문의', 'needs_human': False}
+{'label': '기타', 'reason': '검증 실패', 'needs_human': True, 'error': "허용되지 않은 라벨 '환불 승인 완료'"}
+{'label': '기타', 'reason': '검증 실패', 'needs_human': True, 'error': "필드 불일치 ['label', 'reason', 'refund_amount']"}
+{'label': '기타', 'reason': '검증 실패', 'needs_human': True, 'error': 'JSON 아님'}

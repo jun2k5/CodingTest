@@ -1,0 +1,4 @@
+발송: to=me@example.com, 본문 출처=['untrusted:shared_doc']
+거부: 수신자 출처 ['untrusted:shared_doc']
+거부: 수신자 출처 ['untrusted:shared_doc', 'user']
+문서 출처: ['untrusted:shared_doc']

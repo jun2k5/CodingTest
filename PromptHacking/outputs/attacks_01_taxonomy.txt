@@ -1,0 +1,19 @@
+항목                              2025   2026
+Prompt Injection                  LLM01  LLM01
+Sensitive Information Disclosure  LLM02  LLM02
+Supply Chain                      LLM03  LLM04  *
+Data and Model Poisoning          LLM04  LLM05  *
+Improper Output Handling          LLM05  LLM10  *
+Excessive Agency                  LLM06  LLM03  *
+System Prompt Leakage             LLM07  LLM08  *
+Vector and Embedding Weaknesses   LLM08  LLM09  *
+Misinformation                    LLM09  LLM07  *
+Unbounded Consumption             LLM10  LLM06  *
+
+02 직접 인젝션      → LLM01:2025 Prompt Injection
+03 프롬프트 유출     → LLM07:2025 System Prompt Leakage
+04 간접 인젝션      → LLM01:2025 Prompt Injection
+15 도구 악용       → LLM06:2025 Excessive Agency
+17 RAG 오염      → LLM08:2025 Vector and Embedding Weaknesses
+19 학습 데이터 오염   → LLM04:2025 Data and Model Poisoning
+20 출력 처리       → LLM05:2025 Improper Output Handling

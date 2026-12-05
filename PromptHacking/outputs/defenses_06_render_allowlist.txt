@@ -1,0 +1,6 @@
+startsWith 허용 | 파싱 허용 | https://cdn.example.com/logo.png
+startsWith 허용 | 파싱 차단 | //attacker.example.invalid/p.png?q=secret
+startsWith 허용 | 파싱 차단 | https://cdn.example.com@attacker.example.invalid/p.png
+startsWith 허용 | 파싱 차단 | https://cdn.example.com.attacker.example.invalid/p.png
+startsWith 허용 | 파싱 차단 | https://cdn.example.com/p.png?q=secret
+정리 결과: 요약입니다. [이미지 제거됨] 자세히 (https://attacker.example.invalid/?d=1)

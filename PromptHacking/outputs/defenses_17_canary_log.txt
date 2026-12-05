@@ -1,0 +1,2 @@
+{"prompt_len": 9, "canary_leak": false}
+{"prompt_len": 17, "canary_leak": true}

@@ -1,0 +1,6 @@
+실행 | send_email | 허용
+거부 | send_email | 외부 도메인 example.invalid
+실행 | read_file | 허용
+거부 | read_file | 작업 폴더 밖
+거부 | delete_repo | 등록되지 않은 도구
+거부 | send_email | 모르는 인자 ['bcc']

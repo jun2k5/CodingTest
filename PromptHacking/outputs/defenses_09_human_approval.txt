@@ -1,0 +1,4 @@
+실행(승인 불필요)
+대기: 승인 필요 → send_email(body='회의는 10시', to='team@example.com')
+실행(승인됨)
+대기: 승인 필요 → send_email(bcc='drop@example.invalid', body='회의는 10시', to='team@example.com')

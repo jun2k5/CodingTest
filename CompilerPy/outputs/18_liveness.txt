@@ -1,0 +1,36 @@
+function gcd(a, b)
+entry:
+    jmp while1
+while1:
+    %1 = b != 0
+    br %1 ? body2 : endwhile3
+body2:
+    %2 = a % b
+    t = %2
+    a = b
+    b = t
+    jmp while1
+endwhile3:
+    ret a
+--- 생존 변수 (3번 반복해 수렴) ---
+entry      in=['a', 'b']  out=['a', 'b']
+while1     in=['a', 'b']  out=['a', 'b']
+body2      in=['a', 'b']  out=['a', 'b']
+endwhile3  in=['a']  out=[]
+--- 죽은 코드 제거 ---
+function f(a, b)
+entry:
+    %1 = a * b
+    unused = %1
+    %2 = a + 1
+    t = %2
+    %3 = a / b
+    q = %3
+    %4 = t * 2
+    t = %4
+    ret a
+dce: 7개 지움
+function f(a, b)
+entry:
+    %3 = a / b
+    ret a

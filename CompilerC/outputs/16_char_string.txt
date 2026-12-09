@@ -1,0 +1,49 @@
+  .intel_syntax noprefix
+  .data
+  .align 1
+.L.str.0:
+  .byte 104
+  .byte 105
+  .byte 10
+  .byte 0
+  .globl main
+  .text
+main:
+  push rbp
+  mov rbp, rsp
+  sub rsp, 16
+  lea rax, [rbp - 8]
+  push rax
+  lea rax, [rip + .L.str.0]
+  pop rdi
+  mov QWORD PTR [rdi], rax
+  lea rax, [rbp - 8]
+  mov rax, QWORD PTR [rax]
+  push rax
+  pop rdi
+  mov eax, 0
+  call printf
+  movsxd rax, eax
+  mov rax, 1
+  push rax
+  lea rax, [rbp - 8]
+  mov rax, QWORD PTR [rax]
+  pop rdi
+  add rax, rdi
+  movsx rax, BYTE PTR [rax]
+  jmp .L.return.main
+  mov rax, 0
+.L.return.main:
+  mov rsp, rbp
+  pop rbp
+  ret
+hi
+종료 코드: 105
+$ ./mycc tests/strings.c 로 만든 실행 파일
+compiler 8
+relipmoc
+tab[	] quote["] backslash[\]
+'C' 97 10
+3
+-56
+4 16

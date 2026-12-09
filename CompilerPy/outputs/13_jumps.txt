@@ -1,0 +1,33 @@
+== <main> (params=0, slots=1) ==
+   0  CONST         0
+   1  STORE         0
+   2  LOAD          0
+   3  CONST         3
+   4  LT            
+   5  JUMP_IF_FALSE 24
+   6  LOAD          0
+   7  CONST         1
+   8  EQ            
+   9  JUMP_IF_FALSE 12
+  10  CONST         1
+  11  JUMP          13
+  12  CONST         0
+  13  JUMP_IF_FALSE 17
+  14  CONST         100
+  15  PRINT         
+  16  JUMP          19
+  17  LOAD          0
+  18  PRINT         
+  19  LOAD          0
+  20  CONST         1
+  21  ADD           
+  22  STORE         0
+  23  JUMP          2
+  24  HALT          
+--- 백패칭 기록 (위치, 명령, 채운 목적지) ---
+(9, 'JUMP_IF_FALSE', 12)
+(11, 'JUMP', 13)
+(13, 'JUMP_IF_FALSE', 17)
+(16, 'JUMP', 19)
+(5, 'JUMP_IF_FALSE', 24)
+출력: ['0', '100', '2']

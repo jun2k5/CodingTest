@@ -1,0 +1,50 @@
+[-fno-fold]
+function main
+  block
+    block
+      expr
+        =  : int
+          var x  : int
+          +  : int
+            *  : int
+              num 2  : int
+              num 3  : int
+            num 4  : int
+    if
+      <  : int
+        num 1  : int
+        num 0  : int
+      return
+        num 99  : int
+    return
+      *  : int
+        var x  : int
+        -  : int
+          num 10  : int
+          num 8  : int
+[상수 접기]
+function main
+  block
+    block
+      expr
+        =  : int
+          var x  : int
+          num 10  : int
+    block
+    return
+      *  : int
+        var x  : int
+        num 2  : int
+접은 노드: 5
+어셈블리 줄 수: 접기 전 55, 접은 뒤 26
+[0으로 나누기는 접지 않는다]
+function main
+  block
+    return
+      /  : int
+        num 1  : int
+        num 0  : int
+접은 노드: 0
+[int 범위로 자른다]
+0
+종료 코드: 0

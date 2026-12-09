@@ -1,0 +1,17 @@
+// 상수 전파와 죽은 코드 제거가 할 일이 많은 프로그램
+let width = 6;
+let height = 7;
+let area = width * height;
+let debug = false;
+if debug {
+    print(0);
+}
+let unused = area * 100;
+let x = area + 0;
+print(x * 1);
+let k = 0;
+while k < 3 {
+    let scale = 10;
+    print(k * scale + area);
+    k = k + 1;
+}

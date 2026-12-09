@@ -1,0 +1,25 @@
+program   = { fn_decl | stmt } EOF
+fn_decl   = "fn" IDENT "(" [ param { "," param } ] ")" [ "->" type ] block
+param     = IDENT ":" type
+type      = "int" | "bool"
+block     = "{" { stmt } "}"
+stmt      = "let" IDENT [ ":" type ] "=" expr ";"
+          | IDENT "=" expr ";"
+          | "if" expr block [ "else" ( if_stmt | block ) ]
+          | "while" expr block
+          | "return" [ expr ] ";"
+          | "print" "(" expr ")" ";"
+          | block
+          | expr ";"
+expr      = 연산자 우선순위 표를 따른다(06편)
+primary   = INT | "true" | "false" | IDENT | IDENT "(" [ expr { "," expr } ] ")" | "(" expr ")"
+
+통과   let x = 1 + 2;
+통과   let ok: bool = 1 < 2 && true;
+통과   if 1 < 2 { print(1); } else if 2 < 3 { print(2); } else { print(3); }
+거부   let x = 1
+       1:10: parse: ';'이(가) 필요하다(실제: 파일 끝)
+거부   if (1 < 2) print(1);
+       1:12: parse: '{'이(가) 필요하다(실제: 'print')
+거부   fn f() { fn g() {} }
+       1:10: parse: 함수는 최상위에서만 정의할 수 있다

@@ -1,0 +1,24 @@
+function main()
+    %1 = call poly(2)
+    a = %1
+    %2 = a > 0
+    br %2 ? and3 : endif2
+and3:
+    %3 = a < 100
+    br %3 ? then1 : endif2
+then1:
+    print a
+    jmp endif2
+endif2:
+    ret
+
+function poly(x)
+    %1 = 3 * x
+    %2 = %1 * x
+    %3 = 2 * x
+    %4 = %2 + %3
+    %5 = %4 - 7
+    ret %5
+dead1:
+    ret 0
+

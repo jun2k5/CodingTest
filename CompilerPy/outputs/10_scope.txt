@@ -1,0 +1,23 @@
+3:5: resolve: a이(가) 이 스코프에 이미 선언됐다
+   3 |     let a = 1;
+           ^
+4:20: resolve: 정의되지 않은 변수 total
+   4 |     return a + b + total;
+                          ^
+10:7: resolve: 정의되지 않은 변수 k
+  10 | print(k);
+             ^
+11:7: resolve: add은(는) 인자 2개를 받는데 1개를 넘겼다
+  11 | print(add(1));
+             ^
+12:7: resolve: 정의되지 않은 함수 sum
+  12 | print(sum(1, 2));
+             ^
+13:12: resolve: add은(는) 함수다. 변수처럼 쓸 수 없다
+  13 | let add2 = add;
+                  ^
+--- 슬롯 번호 ---
+바깥 x → 슬롯 0
+안쪽 x → 슬롯 1, y의 초기값 x → 슬롯 1
+블록 뒤 z의 초기값 x → 슬롯 0
+main이 쓰는 슬롯 수: 4

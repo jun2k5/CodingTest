@@ -1,0 +1,32 @@
+  .intel_syntax noprefix
+  .globl main
+  .text
+main:
+  push rbp
+  mov rbp, rsp
+  sub rsp, 16
+  lea rax, [rbp - 8]
+  push rax
+  mov rax, 3
+  pop rdi
+  mov DWORD PTR [rdi], eax
+  lea rax, [rbp - 4]
+  push rax
+  mov rax, 5
+  pop rdi
+  mov DWORD PTR [rdi], eax
+  lea rax, [rbp - 4]
+  movsxd rax, DWORD PTR [rax]
+  push rax
+  lea rax, [rbp - 8]
+  movsxd rax, DWORD PTR [rax]
+  pop rdi
+  imul rax, rdi
+  movsxd rax, eax
+  jmp .L.return.main
+  mov rax, 0
+.L.return.main:
+  mov rsp, rbp
+  pop rbp
+  ret
+종료 코드: 15

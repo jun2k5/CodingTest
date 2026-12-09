@@ -1,0 +1,43 @@
+[포인터 + 정수는 원소 크기만큼 곱한다]
+function main
+  block
+    block
+    block
+      expr
+        =  : long*
+          var p  : long*
+          var a  : long[4]
+    return
+      deref  : long
+        +  : long*
+          var p  : long*
+          *  : int
+            num 3  : int
+            num 8  : int
+[-fno-fold로 본 int *p + 1]
+next_int:
+  push rbp
+  mov rbp, rsp
+  sub rsp, 16
+  mov QWORD PTR [rbp - 8], rdi
+  mov rax, 4
+  push rax
+  mov rax, 1
+  pop rdi
+  imul rax, rdi
+  movsxd rax, eax
+  push rax
+  lea rax, [rbp - 8]
+  mov rax, QWORD PTR [rax]
+  pop rdi
+  add rax, rdi
+  jmp .L.return.next_int
+[포인터 - 포인터는 원소 개수]
+종료 코드: 7
+[타입 오류]
+err.c:1: int main() { int *p; int *q; return p + q; }
+                                               ^ 포인터끼리는 더할 수 없다
+err.c:1: int main() { int x; return *x; }
+                                    ^ 포인터가 아닌 값을 역참조했다
+err.c:1: int main() { int a[3]; int b[3]; a = b; return 0; }
+                                          ^ 배열에는 대입할 수 없다

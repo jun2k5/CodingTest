@@ -1,0 +1,10 @@
+$ ./s02 42
+  .intel_syntax noprefix
+  .globl main
+main:
+  mov rax, 42
+  ret
+$ ./r; echo $?
+42
+$ ./s02 300 (종료 코드는 0~255만 남는다)
+44

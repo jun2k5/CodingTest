@@ -1,0 +1,16 @@
+$ ASAN_OPTIONS=detect_leaks=1 ./mycc_asan tests/fib.c (요약)
+SUMMARY: AddressSanitizer: 704 byte(s) leaked in 14 allocation(s).
+$ grep -c calloc src/*.c
+src/codegen.c:0
+src/fold.c:2
+src/main.c:0
+src/parse.c:9
+src/tokenize.c:2
+src/type.c:4
+$ grep -c "free(" src/*.c
+src/codegen.c:0
+src/fold.c:0
+src/main.c:0
+src/parse.c:0
+src/tokenize.c:0
+src/type.c:0

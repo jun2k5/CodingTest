@@ -1,0 +1,39 @@
+$ objdump -d -M intel --no-show-raw-insn d.o
+0000000000000028 <f>:
+  28:	push   rbp
+  29:	mov    rbp,rsp
+  2c:	sub    rsp,0x10
+  30:	mov    DWORD PTR [rbp-0x4],edi
+  33:	mov    rax,0x1
+  3a:	push   rax
+  3b:	mov    rax,0x2
+  42:	push   rax
+  43:	lea    rax,[rbp-0x4]
+  47:	movsxd rax,DWORD PTR [rax]
+  4a:	pop    rdi
+  4b:	imul   rax,rdi
+  4f:	movsxd rax,eax
+  52:	pop    rdi
+  53:	add    rax,rdi
+  56:	movsxd rax,eax
+  59:	jmp    62 <f+0x3a>
+  5b:	mov    rax,0x0
+  62:	mov    rsp,rbp
+  65:	pop    rbp
+  66:	ret
+$ nm d.o
+0000000000000028 T f
+0000000000000000 T main
+[20편 버그 재현: 첨자식의 곱셈 노드에 타입이 없다]
+$ ./mycc_bug b.c
+src/codegen.c:84:9: runtime error: member access within null pointer of type 'struct Type'
+==3295==ERROR: AddressSanitizer: SEGV on unknown address 0x... (pc 0x... bp 0x... sp 0x... T0)
+#0 0x... in sign_extend_result src/codegen.c:84
+#1 0x... in gen_expr src/codegen.c:198
+#2 0x... in gen_expr src/codegen.c:182
+#3 0x... in gen_addr src/codegen.c:49
+SUMMARY: AddressSanitizer: SEGV src/codegen.c:84 in sign_extend_result
+$ ./mycc_bug c.c   (첨자가 상수)
+runtime error 줄 수: 0
+$ ./mycc_bug -fno-fold c.c
+src/codegen.c:84:9: runtime error: member access within null pointer of type 'struct Type'

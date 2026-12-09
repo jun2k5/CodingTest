@@ -1,0 +1,15 @@
+$ ./s03 ' 12 + 34 - 5 '
+  .intel_syntax noprefix
+  .globl main
+main:
+  mov rax, 12
+  add rax, 34
+  sub rax, 5
+  ret
+종료 코드: 41
+$ ./s03 '1 + foo + 5'
+1 + foo + 5
+    ^ 토큰으로 나눌 수 없다
+$ ./s03 '1 + + 5'
+1 + + 5
+    ^ 숫자가 필요하다

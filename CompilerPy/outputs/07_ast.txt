@@ -1,0 +1,14 @@
+(fn gcd (a:int b:int) -> int
+  (while (!= b 0)
+    (block
+      (let t (% a b))
+      (set a b)
+      (set b t)))
+  (return a))
+--- 노드 하나의 필드 ---
+Let [('line', 4), ('col', 9), ('name', 't'), ('declared', None), ('slot', None)]
+init = Binary(line=4, col=19, op='%', left=Name(line=4, col=17, name='a', ty=None, slot=None), right=Name(line=4, col=21, name='b', ty=None, slot=None), ty=None)
+--- 노드 종류별 개수 ---
+{'Program': 1, 'FnDecl': 2, 'Block': 8, 'While': 3, 'Binary': 13, 'Name': 18, 'IntLit': 16, 'Let': 4, 'Assign': 5, 'Return': 4, 'If': 3, 'BoolLit': 3, 'Print': 4, 'Call': 2, 'Unary': 2}
+--- 괄호는 AST에 남지 않는다 ---
+(+ 1 2)

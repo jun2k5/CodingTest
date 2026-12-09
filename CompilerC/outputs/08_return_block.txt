@@ -1,0 +1,38 @@
+function main
+  block
+    block
+      expr
+        =  : int
+          var x  : int
+          num 1  : int
+    block
+      block
+        expr
+          =  : int
+            var x  : int
+            num 2  : int
+      expr
+        =  : int
+          var x  : int
+          +  : int
+            var x  : int
+            num 1  : int
+    return
+      var x  : int
+종료 코드: 1
+[return 뒤의 코드]
+  .intel_syntax noprefix
+  .globl main
+  .text
+main:
+  push rbp
+  mov rbp, rsp
+  mov rax, 7
+  jmp .L.return.main
+  mov rax, 8
+  jmp .L.return.main
+  mov rax, 0
+.L.return.main:
+  mov rsp, rbp
+  pop rbp
+  ret

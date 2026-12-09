@@ -1,0 +1,31 @@
+== add3 (params=3, slots=4) ==
+   0  LOAD          0
+   1  LOAD          1
+   2  ADD           
+   3  STORE         3
+   4  LOAD          3
+   5  LOAD          2
+   6  ADD           
+   7  RET           
+   8  CONST         0
+   9  RET           
+--- CALL과 RET 주변 ---
+<main>:0   CONST         1    stack=[]
+<main>:1   CONST         2    stack=[1]
+<main>:2   CONST         3    stack=[1, 2]
+<main>:3   CALL          1    stack=[1, 2, 3]
+add3:0   LOAD          0    stack=[]
+add3:1   LOAD          1    stack=[1]
+add3:2   ADD                stack=[1, 2]
+add3:3   STORE         3    stack=[3]
+add3:4   LOAD          3    stack=[]
+add3:5   LOAD          2    stack=[3]
+add3:6   ADD                stack=[3, 3]
+add3:7   RET                stack=[6]
+<main>:4   PRINT              stack=[6]
+<main>:5   HALT               stack=[]
+--- fib(20): 인터프리터 vs VM ---
+결과 ['6765'] ['6765']
+인터프리터: 노드 방문 229855회, VM: 명령 실행 218910회
+# 실행마다 다름
+인터프리터 0.073s, VM 0.048s

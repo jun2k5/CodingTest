@@ -1,0 +1,5 @@
+mycc
+*.o
+*.s
+*.exe
+tmp*

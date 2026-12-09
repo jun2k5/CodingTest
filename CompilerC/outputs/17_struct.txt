@@ -1,0 +1,27 @@
+$ tests/structs.c: mycc와 gcc 결과
+[mycc]
+dist2 = 25
+sizeof Point=8 Mixed=24 Node=16
+offset c=0 l=8 d=16 i=20
+list sum = 30
+[gcc]
+dist2 = 25
+sizeof Point=8 Mixed=24 Node=16
+offset c=0 l=8 d=16 i=20
+list sum = 30
+[멤버 접근: 주소 + 오프셋]
+get:
+  push rbp
+  mov rbp, rsp
+  sub rsp, 16
+  mov QWORD PTR [rbp - 8], rdi
+  lea rax, [rbp - 8]
+  mov rax, QWORD PTR [rax]
+  add rax, 8
+  mov rax, QWORD PTR [rax]
+  jmp .L.return.get
+  mov rax, 0
+.L.return.get:
+  mov rsp, rbp
+  pop rbp
+  ret

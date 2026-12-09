@@ -1,0 +1,60 @@
+  .intel_syntax noprefix
+  .globl arr
+  .data
+  .align 4
+arr:
+  .zero 16
+  .globl big
+  .data
+  .align 8
+big:
+  .quad 3000000000
+  .globl counter
+  .data
+  .align 4
+counter:
+  .zero 4
+  .globl main
+  .text
+main:
+  push rbp
+  mov rbp, rsp
+  lea rax, [rip + counter]
+  push rax
+  mov rax, 1
+  push rax
+  lea rax, [rip + counter]
+  movsxd rax, DWORD PTR [rax]
+  pop rdi
+  add rax, rdi
+  movsxd rax, eax
+  pop rdi
+  mov DWORD PTR [rdi], eax
+  mov rax, 8
+  push rax
+  lea rax, [rip + arr]
+  pop rdi
+  add rax, rdi
+  push rax
+  mov rax, 7
+  pop rdi
+  mov DWORD PTR [rdi], eax
+  mov rax, 8
+  push rax
+  lea rax, [rip + arr]
+  pop rdi
+  add rax, rdi
+  movsxd rax, DWORD PTR [rax]
+  push rax
+  lea rax, [rip + counter]
+  movsxd rax, DWORD PTR [rax]
+  pop rdi
+  add rax, rdi
+  movsxd rax, eax
+  jmp .L.return.main
+  mov rax, 0
+.L.return.main:
+  mov rsp, rbp
+  pop rbp
+  ret
+종료 코드: 8

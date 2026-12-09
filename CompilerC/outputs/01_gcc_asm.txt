@@ -1,0 +1,27 @@
+$ gcc -O0 -S -masm=intel -fno-asynchronous-unwind-tables -o - g.c (주요 부분)
+	.intel_syntax noprefix
+	.globl	add
+	.type	add, @function
+add:
+	push	rbp
+	mov	rbp, rsp
+	mov	QWORD PTR -8[rbp], rdi
+	mov	QWORD PTR -16[rbp], rsi
+	mov	rdx, QWORD PTR -8[rbp]
+	mov	rax, QWORD PTR -16[rbp]
+	add	rax, rdx
+	pop	rbp
+	ret
+	.size	add, .-add
+	.globl	main
+	.type	main, @function
+main:
+	push	rbp
+	mov	rbp, rsp
+	mov	esi, 2
+	mov	edi, 40
+	call	add
+	pop	rbp
+	ret
+	.size	main, .-main
+종료 코드: 42

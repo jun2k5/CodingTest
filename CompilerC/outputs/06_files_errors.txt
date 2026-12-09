@@ -1,0 +1,20 @@
+$ wc -l src/*.h src/*.c
+169 src/mycc.h
+376 src/codegen.c
+111 src/fold.c
+134 src/main.c
+824 src/parse.c
+266 src/tokenize.c
+123 src/type.c
+2003 total
+[오류 표시]
+err.c:1: int main() { return 1 +; }
+                                ^ 식이 필요하다
+err.c:3:   return y;
+                  ^ 선언되지 않은 변수
+err.c:1: int main() { int a; int a; return 0; }
+                                 ^ a가 이 스코프에 이미 선언됐다
+err.c:1: int main() { return 1 $ 2; }
+                               ^ ';'가 필요하다
+err.c:1: int main() { 1 = 2; }
+                      ^ 대입할 수 있는 값(lvalue)이 아니다

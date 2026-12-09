@@ -1,0 +1,25 @@
+1:1   kw     'let'
+1:5   ident  'total'
+1:11  op     '='
+1:13  ident  'price'
+1:18  op     '*'
+1:19  int    '3'
+1:20  op     ';'
+2:1   kw     'if'
+2:4   ident  'total'
+2:10  op     '>='
+2:13  int    '100'
+2:17  op     '&&'
+2:20  op     '!'
+2:21  ident  'done'
+2:26  op     '{'
+2:28  op     '}'
+2:29  eof    ''
+--- 최장 일치 ---
+a<=b     → ['a', '<=', 'b']
+a<-b     → ['a', '<', '-', 'b']
+x->y     → ['x', '->', 'y']
+a!=b     → ['a', '!=', 'b']
+a! =b    → ['a', '!', '=', 'b']
+--- 키워드와 식별자 ---
+[('kw', 'if'), ('ident', 'iffy'), ('ident', 'while_'), ('ident', 'int1'), ('kw', 'true')]

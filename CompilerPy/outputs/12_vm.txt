@@ -1,0 +1,25 @@
+== <main> (params=0, slots=1) ==
+   0  CONST         2
+   1  CONST         3
+   2  CONST         4
+   3  MUL           
+   4  ADD           
+   5  STORE         0
+   6  LOAD          0
+   7  CONST         1
+   8  SUB           
+   9  PRINT         
+  10  HALT          
+--- 실행 추적 ---
+<main>:0   CONST         2    stack=[]
+<main>:1   CONST         3    stack=[2]
+<main>:2   CONST         4    stack=[2, 3]
+<main>:3   MUL                stack=[2, 3, 4]
+<main>:4   ADD                stack=[2, 12]
+<main>:5   STORE         0    stack=[14]
+<main>:6   LOAD          0    stack=[]
+<main>:7   CONST         1    stack=[14]
+<main>:8   SUB                stack=[14, 1]
+<main>:9   PRINT              stack=[13]
+<main>:10  HALT               stack=[]
+출력: ['13'] 실행한 명령 11개

@@ -1,0 +1,103 @@
+function main()
+entry:
+    width = 6
+    height = 7
+    %1 = width * height
+    area = %1
+    debug = 0
+    br debug ? then1 : endif2
+then1:
+    print 0
+    jmp endif2
+endif2:
+    %2 = area * 100
+    unused = %2
+    %3 = area + 0
+    x = %3
+    %4 = x * 1
+    print %4
+    k = 0
+    jmp while3
+while3:
+    %5 = k < 3
+    br %5 ? body4 : endwhile5
+body4:
+    scale = 10
+    %6 = k * scale
+    %7 = %6 + area
+    print %7
+    %8 = k + 1
+    k = %8
+    jmp while3
+endwhile5:
+    ret
+
+const_prop: 17곳 바꿈
+function main()
+entry:
+    width = 6
+    height = 7
+    %1 = 42
+    area = 42
+    debug = 0
+    jmp endif2
+endif2:
+    %2 = 4200
+    unused = 4200
+    %3 = 42
+    x = 42
+    %4 = 42
+    print 42
+    k = 0
+    jmp while3
+while3:
+    %5 = k < 3
+    br %5 ? body4 : endwhile5
+body4:
+    scale = 10
+    %6 = k * 10
+    %7 = %6 + 42
+    print %7
+    %8 = k + 1
+    k = %8
+    jmp while3
+endwhile5:
+    ret
+--- 0으로 나누기는 접지 않는다 ---
+function main()
+entry:
+    %1 = 10 / 0
+    print 1
+    ret
+--- 경로마다 값이 다르면 상수가 아니다 ---
+function f(n)
+entry:
+    x = 1
+    %1 = n > 0
+    br %1 ? then1 : endif2
+then1:
+    x = 2
+    jmp endif2
+endif2:
+    %2 = x + 5
+    ret %2
+--- 모든 패스를 고정점까지 돌린 main ---
+[('const_prop', 17), ('dce', 11), ('simplify_cfg', 1)]
+function main()
+entry:
+    print 42
+    k = 0
+    jmp while3
+while3:
+    %5 = k < 3
+    br %5 ? body4 : endwhile5
+body4:
+    %6 = k * 10
+    %7 = %6 + 42
+    print %7
+    %8 = k + 1
+    k = %8
+    jmp while3
+endwhile5:
+    ret
+결과 같은가: True

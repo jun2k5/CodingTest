@@ -1,0 +1,53 @@
+function main
+  block
+    block
+      expr
+        =  : int
+          var x  : int
+          num 3  : int
+    block
+      expr
+        =  : int*
+          var p  : int*
+          addr  : int*
+            var x  : int
+    expr
+      =  : int
+        deref  : int
+          var p  : int*
+        num 5  : int
+    return
+      var x  : int
+접은 노드: 0
+  .intel_syntax noprefix
+  .globl main
+  .text
+main:
+  push rbp
+  mov rbp, rsp
+  sub rsp, 16
+  lea rax, [rbp - 12]
+  push rax
+  mov rax, 3
+  pop rdi
+  mov DWORD PTR [rdi], eax
+  lea rax, [rbp - 8]
+  push rax
+  lea rax, [rbp - 12]
+  pop rdi
+  mov QWORD PTR [rdi], rax
+  lea rax, [rbp - 8]
+  mov rax, QWORD PTR [rax]
+  push rax
+  mov rax, 5
+  pop rdi
+  mov DWORD PTR [rdi], eax
+  lea rax, [rbp - 12]
+  movsxd rax, DWORD PTR [rax]
+  jmp .L.return.main
+  mov rax, 0
+.L.return.main:
+  mov rsp, rbp
+  pop rbp
+  ret
+종료 코드: 5

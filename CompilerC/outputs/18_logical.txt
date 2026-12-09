@@ -1,0 +1,26 @@
+f:
+  push rbp
+  mov rbp, rsp
+  sub rsp, 16
+  mov DWORD PTR [rbp - 4], edi
+  mov DWORD PTR [rbp - 8], esi
+  lea rax, [rbp - 4]
+  movsxd rax, DWORD PTR [rax]
+  cmp rax, 0
+  je .L.false.1
+  lea rax, [rbp - 8]
+  movsxd rax, DWORD PTR [rax]
+  cmp rax, 0
+  je .L.false.1
+  mov rax, 1
+  jmp .L.end.1
+.L.false.1:
+  mov rax, 0
+.L.end.1:
+  jmp .L.return.f
+  mov rax, 0
+.L.return.f:
+  mov rsp, rbp
+  pop rbp
+  ret
+종료 코드: 1

@@ -1,0 +1,47 @@
+    .globl mini_sum_to
+mini_sum_to:
+    push rbp
+    mov rbp, rsp
+    push rbx
+    push r12
+    push r13
+    push r14
+    mov rbx, rdi
+.Lsum_to_entry:
+    mov r12, 0
+    mov r13, 1
+.Lsum_to_while1:
+    mov rax, r13
+    mov r10, rbx
+    cmp rax, r10
+    setle al
+    movzx eax, al
+    mov r14, rax
+    mov rax, r14
+    test rax, rax
+    je .Lsum_to_endwhile3
+.Lsum_to_body2:
+    mov rax, r12
+    mov r10, r13
+    add rax, r10
+    mov r14, rax
+    mov r12, r14
+    mov rax, r13
+    mov r10, 1
+    add rax, r10
+    mov r14, rax
+    mov r13, r14
+    jmp .Lsum_to_while1
+.Lsum_to_endwhile3:
+    mov rax, r12
+    jmp .Lsum_to_ret
+.Lsum_to_ret:
+    lea rsp, [rbp - 32]
+    pop r14
+    pop r13
+    pop r12
+    pop rbx
+    pop rbp
+    ret
+--- 실행 ---
+네이티브: ['5050', '-3', '-2'] 인터프리터: ['5050', '-3', '-2']

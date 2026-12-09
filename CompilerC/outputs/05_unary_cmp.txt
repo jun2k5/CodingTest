@@ -1,0 +1,36 @@
+[-x와 비교 연산]
+  .intel_syntax noprefix
+  .globl main
+  .text
+main:
+  push rbp
+  mov rbp, rsp
+  mov rax, 1
+  push rax
+  mov rax, 2
+  push rax
+  mov rax, 3
+  neg rax
+  movsxd rax, eax
+  pop rdi
+  cmp rax, rdi
+  setl al
+  movzx rax, al
+  pop rdi
+  cmp rax, rdi
+  sete al
+  movzx rax, al
+  jmp .L.return.main
+  mov rax, 0
+.L.return.main:
+  mov rsp, rbp
+  pop rbp
+  ret
+종료 코드: 1
+[a > b 는 b < a 로 바뀐다]
+function main
+  block
+    return
+      <  : int
+        num 3  : int
+        num 5  : int

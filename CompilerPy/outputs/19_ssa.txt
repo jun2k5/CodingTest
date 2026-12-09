@@ -1,0 +1,105 @@
+function collatz(n)
+entry:
+    steps = 0
+    jmp while1
+while1:    ; preds: entry, endif5
+    %1 = n != 1
+    br %1 ? body2 : endwhile3
+body2:    ; preds: while1
+    %2 = n % 2
+    %3 = %2 == 0
+    br %3 ? then4 : else6
+then4:    ; preds: body2
+    %4 = n / 2
+    n = %4
+    jmp endif5
+else6:    ; preds: body2
+    %5 = 3 * n
+    %6 = %5 + 1
+    n = %6
+    jmp endif5
+endif5:    ; preds: then4, else6
+    %7 = steps + 1
+    steps = %7
+    jmp while1
+endwhile3:    ; preds: while1
+    ret steps
+--- 직속 지배자와 지배 경계 ---
+entry      idom=entry      DF=[]
+while1     idom=entry      DF=['while1']
+body2      idom=while1     DF=['while1']
+then4      idom=body2      DF=['endif5']
+else6      idom=body2      DF=['endif5']
+endif5     idom=body2      DF=['while1']
+endwhile3  idom=while1     DF=[]
+--- SSA (phi 3개) ---
+function collatz(n)
+entry:
+    steps_1 = 0
+    jmp while1
+while1:    ; preds: entry, endif5
+    n_1 = phi(entry: n, endif5: n_4)
+    steps_2 = phi(entry: steps_1, endif5: steps_3)
+    %1_1 = n_1 != 1
+    br %1_1 ? body2 : endwhile3
+body2:    ; preds: while1
+    %2_1 = n_1 % 2
+    %3_1 = %2_1 == 0
+    br %3_1 ? then4 : else6
+then4:    ; preds: body2
+    %4_1 = n_1 / 2
+    n_3 = %4_1
+    jmp endif5
+else6:    ; preds: body2
+    %5_1 = 3 * n_1
+    %6_1 = %5_1 + 1
+    n_2 = %6_1
+    jmp endif5
+endif5:    ; preds: then4, else6
+    n_4 = phi(then4: n_3, else6: n_2)
+    %7_1 = steps_2 + 1
+    steps_3 = %7_1
+    jmp while1
+endwhile3:    ; preds: while1
+    ret steps_2
+SSA 상태로 실행: ['111'] 인터프리터: ['111']
+--- SSA 되돌리기 (쪼갠 임계 간선 0개) ---
+function collatz(n)
+entry:
+    steps_1 = 0
+    n_1_in_entry = n
+    steps_2_in_entry = steps_1
+    n_1 = n_1_in_entry
+    steps_2 = steps_2_in_entry
+    jmp while1
+while1:    ; preds: entry, endif5
+    %1_1 = n_1 != 1
+    br %1_1 ? body2 : endwhile3
+body2:    ; preds: while1
+    %2_1 = n_1 % 2
+    %3_1 = %2_1 == 0
+    br %3_1 ? then4 : else6
+then4:    ; preds: body2
+    %4_1 = n_1 / 2
+    n_3 = %4_1
+    n_4_in_then4 = n_3
+    n_4 = n_4_in_then4
+    jmp endif5
+else6:    ; preds: body2
+    %5_1 = 3 * n_1
+    %6_1 = %5_1 + 1
+    n_2 = %6_1
+    n_4_in_else6 = n_2
+    n_4 = n_4_in_else6
+    jmp endif5
+endif5:    ; preds: then4, else6
+    %7_1 = steps_2 + 1
+    steps_3 = %7_1
+    n_1_in_endif5 = n_4
+    steps_2_in_endif5 = steps_3
+    n_1 = n_1_in_endif5
+    steps_2 = steps_2_in_endif5
+    jmp while1
+endwhile3:    ; preds: while1
+    ret steps_2
+되돌린 뒤 실행: ['111']

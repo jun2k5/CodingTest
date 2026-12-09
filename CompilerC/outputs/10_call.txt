@@ -1,0 +1,48 @@
+main:
+  push rbp
+  mov rbp, rsp
+  sub rsp, 16
+  lea rax, [rbp - 4]
+  push rax
+  mov rax, 10
+  pop rdi
+  mov DWORD PTR [rdi], eax
+  lea rax, [rbp - 4]
+  movsxd rax, DWORD PTR [rax]
+  push rax
+  mov rax, 1
+  push rax
+  mov rax, 2
+  push rax
+  mov rax, 3
+  push rax
+  mov rax, 4
+  push rax
+  mov rax, 5
+  push rax
+  mov rax, 6
+  push rax
+  pop r9
+  pop r8
+  pop rcx
+  pop rdx
+  pop rsi
+  pop rdi
+  sub rsp, 8
+  mov eax, 0
+  call add6
+  add rsp, 8
+  movsxd rax, eax
+  pop rdi
+  add rax, rdi
+  movsxd rax, eax
+  jmp .L.return.main
+  mov rax, 0
+.L.return.main:
+  mov rsp, rbp
+  pop rbp
+  ret
+종료 코드: 31
+[printf 호출]
+2 + 3 = 5
+종료 코드: 0
